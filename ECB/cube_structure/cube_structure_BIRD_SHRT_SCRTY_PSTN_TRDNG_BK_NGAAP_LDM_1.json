@@ -104,10 +104,10 @@
     "description" : "The date the data refers to.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_TRDNG_BK_NGAAP_LDM_1__INVSTR_PRTY_RPRTNG_AGNT_ID",
+    "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_TRDNG_BK_NGAAP_LDM_1__INVSTR_RPRTNG_AGNT_ID",
     "cube_structure_id" : "BIRD_SHRT_SCRTY_PSTN_TRDNG_BK_NGAAP_LDM_1",
-    "cube_variable_code" : "INVSTR_PRTY_RPRTNG_AGNT_ID",
-    "variable_id" : "INVSTR_PRTY_RPRTNG_AGNT_ID",
+    "cube_variable_code" : "INVSTR_RPRTNG_AGNT_ID",
+    "variable_id" : "INVSTR_RPRTNG_AGNT_ID",
     "role" : "D",
     "order" : "6",
     "subdomain_id" : "STRNG_RSTRCTD_ID",
@@ -152,10 +152,10 @@
     "description" : "Investor accounting standard",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_TRDNG_BK_NGAAP_LDM_1__INVSTR_PRTY_RL_TYP",
+    "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_TRDNG_BK_NGAAP_LDM_1__INVSTR_RL_TYP",
     "cube_structure_id" : "BIRD_SHRT_SCRTY_PSTN_TRDNG_BK_NGAAP_LDM_1",
-    "cube_variable_code" : "INVSTR_PRTY_RL_TYP",
-    "variable_id" : "INVSTR_PRTY_RL_TYP",
+    "cube_variable_code" : "INVSTR_RL_TYP",
+    "variable_id" : "INVSTR_RL_TYP",
     "role" : "D",
     "order" : "9",
     "subdomain_id" : "PRTY_RL_TYP",
@@ -168,10 +168,10 @@
     "description" : "The investor role.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_TRDNG_BK_NGAAP_LDM_1__INVSTR_PRTY_ID",
+    "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_TRDNG_BK_NGAAP_LDM_1__INVSTR_ID",
     "cube_structure_id" : "BIRD_SHRT_SCRTY_PSTN_TRDNG_BK_NGAAP_LDM_1",
-    "cube_variable_code" : "INVSTR_PRTY_ID",
-    "variable_id" : "INVSTR_PRTY_ID",
+    "cube_variable_code" : "INVSTR_ID",
+    "variable_id" : "INVSTR_ID",
     "role" : "D",
     "order" : "10",
     "subdomain_id" : "STRNG_120_ID",
@@ -200,10 +200,10 @@
     "description" : "A discriminator to distinguish between trading and banking (or non-trading) book.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_TRDNG_BK_NGAAP_LDM_1__HRCTS_TRDNG_PSTNS_FV",
+    "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_TRDNG_BK_NGAAP_LDM_1__HRCTS_TRDNG_PSTN_FV",
     "cube_structure_id" : "BIRD_SHRT_SCRTY_PSTN_TRDNG_BK_NGAAP_LDM_1",
-    "cube_variable_code" : "HRCTS_TRDNG_PSTNS_FV",
-    "variable_id" : "HRCTS_TRDNG_PSTNS_FV",
+    "cube_variable_code" : "HRCTS_TRDNG_PSTN_FV",
+    "variable_id" : "HRCTS_TRDNG_PSTN_FV",
     "role" : "O",
     "order" : "12",
     "subdomain_id" : "MNTRY_NN_NGTV_2D",
@@ -213,7 +213,7 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "Haircut for trading position valued at fair value for the Balance sheet recognised financial asset instrument according to national general accepted accounting principles (nGAAP). \nAccording to Annex V (5.29):\nWhere applicable under national GAAP based on BAD, ‘Haircuts for trading positions valued at fair value’ shall be reported. The haircuts decrease the value of trading assets and increase the value of trading liabilities.",
+    "description" : "Haircut for trading position valued at fair value for the Balance sheet recognised financial asset instrument according to national general accepted accounting principles (nGAAP). \nAccording to Annex V (5.29):\nWhere applicable under national GAAP based on BAD, â€˜Haircuts for trading positions valued at fair valueâ€™ shall be reported. The haircuts decrease the value of trading assets and increase the value of trading liabilities.",
     "is_implemented" : "true"
   } ]
 }

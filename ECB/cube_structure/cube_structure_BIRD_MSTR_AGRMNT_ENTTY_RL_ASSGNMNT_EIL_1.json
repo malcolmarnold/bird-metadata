@@ -14,7 +14,7 @@
     "variable_id" : "RPRTNG_AGNT_ID",
     "role" : "D",
     "order" : "0",
-    "subdomain_id" : "STRNG_120_ID",
+    "subdomain_id" : "STRNG_RSTRCTD_ID",
     "variable_set_id" : null,
     "member_id" : null,
     "dimension_type" : null,
@@ -78,7 +78,7 @@
     "variable_id" : "PRTY_ID",
     "role" : "D",
     "order" : "4",
-    "subdomain_id" : "STRNG_RSTRCTD_ID",
+    "subdomain_id" : "STRNG_120_ID",
     "variable_set_id" : null,
     "member_id" : null,
     "dimension_type" : null,
@@ -120,10 +120,10 @@
     "description" : "An identifier to uniquely identify each master agreement.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_MSTR_AGRMNT_ENTTY_RL_ASSGNMNT_EIL_1__TYP_MSTR_AGRMNT_ENTTY_RL_ASSGNMNT",
+    "cube_structure_item_id" : "BIRD_MSTR_AGRMNT_ENTTY_RL_ASSGNMNT_EIL_1__MSTR_AGRMNT_ENTTY_RL_ASSGNMNT_TYP",
     "cube_structure_id" : "BIRD_MSTR_AGRMNT_ENTTY_RL_ASSGNMNT_EIL_1",
-    "cube_variable_code" : "TYP_MSTR_AGRMNT_ENTTY_RL_ASSGNMNT",
-    "variable_id" : "TYP_MSTR_AGRMNT_ENTTY_RL_ASSGNMNT",
+    "cube_variable_code" : "MSTR_AGRMNT_ENTTY_RL_ASSGNMNT_TYP",
+    "variable_id" : "MSTR_AGRMNT_ENTTY_RL_ASSGNMNT_TYP",
     "role" : "O",
     "order" : "7",
     "subdomain_id" : "TYP_MSTR_AGRMNT_ENTTY_RL_ASSGNMNT_INPT",
@@ -133,7 +133,7 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : null,
+    "description" : "A discriminator to distinguish between different assignments between a master agreement and involved party roles, for example master agreement central counterparty assignment.",
     "is_implemented" : "true"
   } ]
 }

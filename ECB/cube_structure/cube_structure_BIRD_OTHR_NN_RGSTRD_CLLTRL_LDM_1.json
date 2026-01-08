@@ -1,7 +1,7 @@
 {
   "maintenance_agency_id" : "ECB",
   "cube_structure_id" : "BIRD_OTHR_NN_RGSTRD_CLLTRL_LDM_1",
-  "name" : "Other non-registered collateral",
+  "name" : "Other physical collateral",
   "code" : "BIRD_OTHR_NN_RGSTRD_CLLTRL_LDM",
   "description" : "Other non-registered collateral is Non-registered collateral other than Rolling stock collateral, Machinery and equipment collateral, Inventory collateral or Commodity collateral.",
   "valid_from" : "2023-07-01",
@@ -88,10 +88,10 @@
     "description" : "An identifier to uniquely identify each collateral.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_OTHR_NN_RGSTRD_CLLTRL_LDM_1__TYP_PRTCTN_VL_APPRCH",
+    "cube_structure_item_id" : "BIRD_OTHR_NN_RGSTRD_CLLTRL_LDM_1__TYP_PRTCTN_VL_APPRCH_NTNL_AMNT",
     "cube_structure_id" : "BIRD_OTHR_NN_RGSTRD_CLLTRL_LDM_1",
-    "cube_variable_code" : "TYP_PRTCTN_VL_APPRCH",
-    "variable_id" : "TYP_PRTCTN_VL_APPRCH",
+    "cube_variable_code" : "TYP_PRTCTN_VL_APPRCH_NTNL_AMNT",
+    "variable_id" : "TYP_PRTCTN_VL_APPRCH_NTNL_AMNT",
     "role" : "O",
     "order" : "5",
     "subdomain_id" : "PRTCTN_VLTN_APPRCH",
@@ -118,6 +118,22 @@
     "is_flow" : "false",
     "is_mandatory" : "true",
     "description" : "The notional amount on a financial instrument is the nominal or face amount that is used to calculate payments made on that instrument.",
+    "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_OTHR_NN_RGSTRD_CLLTRL_LDM_1__FV_AMNT_CLLTRL",
+    "cube_structure_id" : "BIRD_OTHR_NN_RGSTRD_CLLTRL_LDM_1",
+    "cube_variable_code" : "FV_AMNT_CLLTRL",
+    "variable_id" : "FV_AMNT_CLLTRL",
+    "role" : "O",
+    "order" : "7",
+    "subdomain_id" : "MNTRY",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "false",
+    "description" : "Fair value of the collateral as defined in IFRS 13.9.",
     "is_implemented" : "true"
   } ]
 }

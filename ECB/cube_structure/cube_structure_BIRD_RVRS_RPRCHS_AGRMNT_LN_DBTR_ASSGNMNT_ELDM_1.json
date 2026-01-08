@@ -183,5 +183,37 @@
     "is_mandatory" : "true",
     "description" : "An identifier applied by the reporting agent to uniquely identify each instrument under a single contract. Each instrument must have one instrument identifier. This value will not change over time and cannot be used as the instrument identifier for any other instrument under the same contract.",
     "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_RVRS_RPRCHS_AGRMNT_LN_DBTR_ASSGNMNT_ELDM_1__MN_DBTR_INDCTR",
+    "cube_structure_id" : "BIRD_RVRS_RPRCHS_AGRMNT_LN_DBTR_ASSGNMNT_ELDM_1",
+    "cube_variable_code" : "MN_DBTR_INDCTR",
+    "variable_id" : "MN_DBTR_INDCTR",
+    "role" : "O",
+    "order" : "11",
+    "subdomain_id" : "MN_DBTR_INDCTR",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "true",
+    "description" : "An indicator specifying if a debtor is the main debtor.",
+    "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_RVRS_RPRCHS_AGRMNT_LN_DBTR_ASSGNMNT_ELDM_1__JNT_LBLTY_AMNT",
+    "cube_structure_id" : "BIRD_RVRS_RPRCHS_AGRMNT_LN_DBTR_ASSGNMNT_ELDM_1",
+    "cube_variable_code" : "JNT_LBLTY_AMNT",
+    "variable_id" : "JNT_LBLTY_AMNT",
+    "role" : "O",
+    "order" : "12",
+    "subdomain_id" : "MNTRY_NN_NGTV_2D",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "true",
+    "description" : "Outstanding nominal amount for which each debtor is liable in relation to a single instrument where there are two or more debtors.",
+    "is_implemented" : "true"
   } ]
 }

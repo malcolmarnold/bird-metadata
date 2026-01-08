@@ -8,10 +8,10 @@
   "valid_to" : "9999-12-31",
   "version" : "1",
   "cube_structure_item" : [ {
-    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_DRVD_DT_ELDM_1__INSTRMNT_RFRNC_DT",
+    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_DRVD_DT_ELDM_1__BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_RFRNC_DT",
     "cube_structure_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_DRVD_DT_ELDM_1",
-    "cube_variable_code" : "INSTRMNT_RFRNC_DT",
-    "variable_id" : "INSTRMNT_RFRNC_DT",
+    "cube_variable_code" : "BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_RFRNC_DT",
+    "variable_id" : "BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_RFRNC_DT",
     "role" : "D",
     "order" : "0",
     "subdomain_id" : "DT_FLL",
@@ -24,10 +24,10 @@
     "description" : "The date the data refers to.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_DRVD_DT_ELDM_1__INSTRMNT_RPRTNG_AGNT_ID",
+    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_DRVD_DT_ELDM_1__BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_RPRTNG_AGNT_ID",
     "cube_structure_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_DRVD_DT_ELDM_1",
-    "cube_variable_code" : "INSTRMNT_RPRTNG_AGNT_ID",
-    "variable_id" : "INSTRMNT_RPRTNG_AGNT_ID",
+    "cube_variable_code" : "BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_RPRTNG_AGNT_ID",
+    "variable_id" : "BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_RPRTNG_AGNT_ID",
     "role" : "D",
     "order" : "1",
     "subdomain_id" : "STRNG_RSTRCTD_ID",
@@ -72,10 +72,10 @@
     "description" : "Balance sheet recognised financial asset instrument accounting standard",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_DRVD_DT_ELDM_1__INSTRMNT_RL_TYP",
+    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_DRVD_DT_ELDM_1__BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_RL_TYP",
     "cube_structure_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_DRVD_DT_ELDM_1",
-    "cube_variable_code" : "INSTRMNT_RL_TYP",
-    "variable_id" : "INSTRMNT_RL_TYP",
+    "cube_variable_code" : "BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_RL_TYP",
+    "variable_id" : "BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_RL_TYP",
     "role" : "D",
     "order" : "4",
     "subdomain_id" : "INSTRMNT_RL_TYP",
@@ -88,10 +88,10 @@
     "description" : "A discriminator to distinguish between different roles an instrument may act in. Examples are financial asset instrument, financial liability instrument.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_DRVD_DT_ELDM_1__INSTRMNT_ID",
+    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_DRVD_DT_ELDM_1__BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ID",
     "cube_structure_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_DRVD_DT_ELDM_1",
-    "cube_variable_code" : "INSTRMNT_ID",
-    "variable_id" : "INSTRMNT_ID",
+    "cube_variable_code" : "BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ID",
+    "variable_id" : "BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ID",
     "role" : "D",
     "order" : "5",
     "subdomain_id" : "STRNG_120_ID",

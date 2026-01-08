@@ -6,7 +6,7 @@
   "name" : "Transfer between impairment stages derivation rule",
   "code" : "TRNSFR_IMPRMNT_STGS_TR",
   "description" : "This derivation rule aims to obtain the Transfer between impairment stages from its building blocks.",
-  "algorithm" : "SET TRNSFR_IMPRMNT_STGS =\n        CASE\n            WHEN INTL_IMPRMNT_STTS = 23\n                THEN\n                    CASE\n                        WHEN IMPRMNT_STTS = 24 THEN 3\n                        WHEN IMPRMNT_STTS = 25 THEN 5\n                    END\n\n            WHEN INTL_IMPRMNT_STTS = 24\n                THEN\n                    CASE\n                        WHEN IMPRMNT_STTS = 23 THEN 1\n                        WHEN IMPRMNT_STTS = 25 THEN 6\n                    END\n\n            WHEN INTL_IMPRMNT_STTS = 25\n                THEN\n                    CASE\n                        WHEN IMPRMNT_STTS = 23 THEN 2\n                        WHEN IMPRMNT_STTS = 24 THEN 4\n                    END\n        END;",
+  "algorithm" : "SET TRNSFR_IMPRMNT_STGS =\n    CASE\n        WHEN INTL_IMPRMNT_STTS = 23\n            THEN\n                CASE\n                    WHEN IMPRMNT_STTS = 24 THEN 3\n                    WHEN IMPRMNT_STTS = 25 THEN 5\n                END\n\n        WHEN INTL_IMPRMNT_STTS = 24\n            THEN\n                CASE\n                    WHEN IMPRMNT_STTS = 23 THEN 1\n                    WHEN IMPRMNT_STTS = 25 THEN 6\n                END\n\n        WHEN INTL_IMPRMNT_STTS = 25\n            THEN\n                CASE\n                    WHEN IMPRMNT_STTS = 23 THEN 2\n                    WHEN IMPRMNT_STTS = 24 THEN 4\n                END\n    END;",
   "valid_from" : "2024-02-28",
   "valid_to" : "9999-12-31",
   "logical_transformation_rule" : [ {

@@ -11,24 +11,15 @@
     "member_id" : "EBA_CU_EBA_ALL",
     "level" : "2",
     "parent_member_id" : "EBA_CU_EBA_x0",
-    "comparator" : null,
+    "comparator" : ">=",
     "operator" : "+",
-    "valid_from" : "1970-01-01",
+    "valid_from" : "1900-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_CU_CU2",
     "member_id" : "EBA_CU_EBA_ALL",
     "level" : "2",
     "parent_member_id" : "EBA_CU_EBA_x0",
-    "comparator" : ">=",
-    "operator" : "+",
-    "valid_from" : "1900-01-01",
-    "valid_to" : "9999-12-31"
-  }, {
-    "member_hierarchy_id" : "EBA_CU_CU2",
-    "member_id" : "EBA_CU_EBA_BGN",
-    "level" : "2",
-    "parent_member_id" : "EBA_CU_EBA_x0",
     "comparator" : null,
     "operator" : "+",
     "valid_from" : "1970-01-01",
@@ -44,7 +35,7 @@
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_CU_CU2",
-    "member_id" : "EBA_CU_EBA_CHF",
+    "member_id" : "EBA_CU_EBA_BGN",
     "level" : "2",
     "parent_member_id" : "EBA_CU_EBA_x0",
     "comparator" : null,
@@ -59,6 +50,15 @@
     "comparator" : ">=",
     "operator" : "+",
     "valid_from" : "1900-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "member_hierarchy_id" : "EBA_CU_CU2",
+    "member_id" : "EBA_CU_EBA_CHF",
+    "level" : "2",
+    "parent_member_id" : "EBA_CU_EBA_x0",
+    "comparator" : null,
+    "operator" : "+",
+    "valid_from" : "1970-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_CU_CU2",
@@ -101,24 +101,15 @@
     "member_id" : "EBA_CU_EBA_EGP",
     "level" : "2",
     "parent_member_id" : "EBA_CU_EBA_x0",
-    "comparator" : null,
+    "comparator" : ">=",
     "operator" : "+",
-    "valid_from" : "1970-01-01",
+    "valid_from" : "1900-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_CU_CU2",
     "member_id" : "EBA_CU_EBA_EGP",
     "level" : "2",
     "parent_member_id" : "EBA_CU_EBA_x0",
-    "comparator" : ">=",
-    "operator" : "+",
-    "valid_from" : "1900-01-01",
-    "valid_to" : "9999-12-31"
-  }, {
-    "member_hierarchy_id" : "EBA_CU_CU2",
-    "member_id" : "EBA_CU_EBA_EUR",
-    "level" : "2",
-    "parent_member_id" : "EBA_CU_EBA_x0",
     "comparator" : null,
     "operator" : "+",
     "valid_from" : "1970-01-01",
@@ -131,6 +122,15 @@
     "comparator" : ">=",
     "operator" : "+",
     "valid_from" : "1900-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "member_hierarchy_id" : "EBA_CU_CU2",
+    "member_id" : "EBA_CU_EBA_EUR",
+    "level" : "2",
+    "parent_member_id" : "EBA_CU_EBA_x0",
+    "comparator" : null,
+    "operator" : "+",
+    "valid_from" : "1970-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_CU_CU2",
@@ -155,18 +155,18 @@
     "member_id" : "EBA_CU_EBA_HRK",
     "level" : "2",
     "parent_member_id" : "EBA_CU_EBA_x0",
-    "comparator" : null,
+    "comparator" : ">=",
     "operator" : "+",
-    "valid_from" : "1970-01-01",
+    "valid_from" : "1900-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_CU_CU2",
     "member_id" : "EBA_CU_EBA_HRK",
     "level" : "2",
     "parent_member_id" : "EBA_CU_EBA_x0",
-    "comparator" : ">=",
+    "comparator" : null,
     "operator" : "+",
-    "valid_from" : "1900-01-01",
+    "valid_from" : "1970-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_CU_CU2",
@@ -209,24 +209,15 @@
     "member_id" : "EBA_CU_EBA_JPY",
     "level" : "2",
     "parent_member_id" : "EBA_CU_EBA_x0",
-    "comparator" : null,
+    "comparator" : ">=",
     "operator" : "+",
-    "valid_from" : "1970-01-01",
+    "valid_from" : "1900-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_CU_CU2",
     "member_id" : "EBA_CU_EBA_JPY",
     "level" : "2",
     "parent_member_id" : "EBA_CU_EBA_x0",
-    "comparator" : ">=",
-    "operator" : "+",
-    "valid_from" : "1900-01-01",
-    "valid_to" : "9999-12-31"
-  }, {
-    "member_hierarchy_id" : "EBA_CU_CU2",
-    "member_id" : "EBA_CU_EBA_LTL",
-    "level" : "2",
-    "parent_member_id" : "EBA_CU_EBA_x0",
     "comparator" : null,
     "operator" : "+",
     "valid_from" : "1970-01-01",
@@ -239,6 +230,15 @@
     "comparator" : ">=",
     "operator" : "+",
     "valid_from" : "1900-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "member_hierarchy_id" : "EBA_CU_CU2",
+    "member_id" : "EBA_CU_EBA_LTL",
+    "level" : "2",
+    "parent_member_id" : "EBA_CU_EBA_x0",
+    "comparator" : null,
+    "operator" : "+",
+    "valid_from" : "1970-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_CU_CU2",
@@ -281,18 +281,18 @@
     "member_id" : "EBA_CU_EBA_NOK",
     "level" : "2",
     "parent_member_id" : "EBA_CU_EBA_x0",
-    "comparator" : null,
+    "comparator" : ">=",
     "operator" : "+",
-    "valid_from" : "1970-01-01",
+    "valid_from" : "1900-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_CU_CU2",
     "member_id" : "EBA_CU_EBA_NOK",
     "level" : "2",
     "parent_member_id" : "EBA_CU_EBA_x0",
-    "comparator" : ">=",
+    "comparator" : null,
     "operator" : "+",
-    "valid_from" : "1900-01-01",
+    "valid_from" : "1970-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_CU_CU2",
@@ -335,24 +335,15 @@
     "member_id" : "EBA_CU_EBA_RSD",
     "level" : "2",
     "parent_member_id" : "EBA_CU_EBA_x0",
-    "comparator" : null,
+    "comparator" : ">=",
     "operator" : "+",
-    "valid_from" : "1970-01-01",
+    "valid_from" : "1900-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_CU_CU2",
     "member_id" : "EBA_CU_EBA_RSD",
     "level" : "2",
     "parent_member_id" : "EBA_CU_EBA_x0",
-    "comparator" : ">=",
-    "operator" : "+",
-    "valid_from" : "1900-01-01",
-    "valid_to" : "9999-12-31"
-  }, {
-    "member_hierarchy_id" : "EBA_CU_CU2",
-    "member_id" : "EBA_CU_EBA_RUB",
-    "level" : "2",
-    "parent_member_id" : "EBA_CU_EBA_x0",
     "comparator" : null,
     "operator" : "+",
     "valid_from" : "1970-01-01",
@@ -365,6 +356,15 @@
     "comparator" : ">=",
     "operator" : "+",
     "valid_from" : "1900-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "member_hierarchy_id" : "EBA_CU_CU2",
+    "member_id" : "EBA_CU_EBA_RUB",
+    "level" : "2",
+    "parent_member_id" : "EBA_CU_EBA_x0",
+    "comparator" : null,
+    "operator" : "+",
+    "valid_from" : "1970-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_CU_CU2",
@@ -425,17 +425,26 @@
     "member_id" : "EBA_CU_EBA_USD",
     "level" : "2",
     "parent_member_id" : "EBA_CU_EBA_x0",
-    "comparator" : null,
+    "comparator" : ">=",
     "operator" : "+",
-    "valid_from" : "1970-01-01",
+    "valid_from" : "1900-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_CU_CU2",
     "member_id" : "EBA_CU_EBA_USD",
     "level" : "2",
     "parent_member_id" : "EBA_CU_EBA_x0",
-    "comparator" : ">=",
+    "comparator" : null,
     "operator" : "+",
+    "valid_from" : "1970-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "member_hierarchy_id" : "EBA_CU_CU2",
+    "member_id" : "EBA_CU_EBA_x0",
+    "level" : "1",
+    "parent_member_id" : null,
+    "comparator" : "=",
+    "operator" : null,
     "valid_from" : "1900-01-01",
     "valid_to" : "9999-12-31"
   }, {
@@ -449,11 +458,11 @@
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_CU_CU2",
-    "member_id" : "EBA_CU_EBA_x0",
-    "level" : "1",
-    "parent_member_id" : null,
-    "comparator" : "=",
-    "operator" : null,
+    "member_id" : "EBA_CU_EBA_x21",
+    "level" : "2",
+    "parent_member_id" : "EBA_CU_EBA_x0",
+    "comparator" : ">=",
+    "operator" : "+",
     "valid_from" : "1900-01-01",
     "valid_to" : "9999-12-31"
   }, {
@@ -464,15 +473,6 @@
     "comparator" : null,
     "operator" : "+",
     "valid_from" : "1970-01-01",
-    "valid_to" : "9999-12-31"
-  }, {
-    "member_hierarchy_id" : "EBA_CU_CU2",
-    "member_id" : "EBA_CU_EBA_x21",
-    "level" : "2",
-    "parent_member_id" : "EBA_CU_EBA_x0",
-    "comparator" : ">=",
-    "operator" : "+",
-    "valid_from" : "1900-01-01",
     "valid_to" : "9999-12-31"
   } ]
 }

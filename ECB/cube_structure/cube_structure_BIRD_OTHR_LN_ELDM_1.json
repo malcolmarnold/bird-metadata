@@ -3,7 +3,7 @@
   "cube_structure_id" : "BIRD_OTHR_LN_ELDM_1",
   "name" : "Other loan",
   "code" : "BIRD_OTHR_LN_ELDM",
-  "description" : "An Other loan is a Loan (excluding Reverse repurchase agreement) that is not one of the following types: Financial lease, Trade receivable, Deposit, Credit card debt, Revolving credit, Overdraft, Reverse repurchase agreement loan.",
+  "description" : "An Other loan is a Loan that is not one of the following types: Financial lease, Trade receivable, Deposit, Credit card debt, Revolving credit, Overdraft, Reverse repurchase agreement loan.",
   "valid_from" : "2023-07-01",
   "valid_to" : "9999-12-31",
   "version" : "1",
@@ -102,6 +102,22 @@
     "is_flow" : "false",
     "is_mandatory" : "true",
     "description" : "An indicator specifying if an instrument is considered revolving or non-revolving.",
+    "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_OTHR_LN_ELDM_1__RPYMNT_RGHTS",
+    "cube_structure_id" : "BIRD_OTHR_LN_ELDM_1",
+    "cube_variable_code" : "RPYMNT_RGHTS",
+    "variable_id" : "RPYMNT_RGHTS",
+    "role" : "O",
+    "order" : "6",
+    "subdomain_id" : "RPYMNT_RGHTS",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "true",
+    "description" : "Classification of credit exposures according to the creditor's rights to claim the repayment of the exposure. On demand or at short notice",
     "is_implemented" : "true"
   } ]
 }

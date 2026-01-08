@@ -3,7 +3,7 @@
   "cube_structure_id" : "BIRD_DPST_ELDM_1",
   "name" : "Deposit",
   "code" : "BIRD_DPST_ELDM",
-  "description" : "A Deposit is a Loan (excluding Reverse repurchase agreement) fulfilling the definition of Regulation (EU) 549/2013, 5.79 (amended, see remark):\nDefinition: deposits are standardised, non-negotiable contracts with the public at large and allowing the placement and the later withdrawal of the principal amount by the creditor. Deposits usually involve the debtor giving back the full principal amount to the investor.\n\nRemark: the original definition includes \"offered by deposit-taking corporations and, in some cases, by central government as debtors\" which was removed because of the dependency on the involved Party.",
+  "description" : "A Deposit is an Instrument fulfilling the definition of Regulation (EU) 549/2013, 5.79 (amended, see remark):\n\nDefinition: deposits are standardised, non-negotiable contracts with the public at large and allowing the placement and the later withdrawal of the principal amount by the creditor. Deposits usually involve the debtor giving back the full principal amount to the investor.\n\nRemark: the original definition includes \"offered by Deposit-taking corporations and, in some cases, by central government as debtors\" which was removed because of the dependency on the involved Party.",
   "valid_from" : "2023-07-01",
   "valid_to" : "9999-12-31",
   "version" : "1",
@@ -134,6 +134,22 @@
     "is_flow" : "false",
     "is_mandatory" : "true",
     "description" : "A discriminator to distinguish the overnight and other deposit according to Regulation (EU) 1071/2013, Annex 2, Part 2 Definitions of instrument categories and Regulation (EU) 549/2013, 5.85.",
+    "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_DPST_ELDM_1__NMNL_AMNT",
+    "cube_structure_id" : "BIRD_DPST_ELDM_1",
+    "cube_variable_code" : "NMNL_AMNT",
+    "variable_id" : "NMNL_AMNT",
+    "role" : "O",
+    "order" : "8",
+    "subdomain_id" : "MNTRY_NN_NGTV_2D",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "true",
+    "description" : "Holding amount at nominal value",
     "is_implemented" : "true"
   } ]
 }

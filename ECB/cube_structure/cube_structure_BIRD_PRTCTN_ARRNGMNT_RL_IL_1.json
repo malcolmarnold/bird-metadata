@@ -62,7 +62,7 @@
     "variable_id" : "ACCNTNG_STNDRD",
     "role" : "D",
     "order" : "3",
-    "subdomain_id" : "ACCNTNG_FRMWRK_INPT",
+    "subdomain_id" : "ACCNTNG_FRMWRK",
     "variable_set_id" : null,
     "member_id" : null,
     "dimension_type" : null,
@@ -72,10 +72,10 @@
     "description" : "Accounting standard",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_PRTCTN_ARRNGMNT_RL_IL_1__PRTCTN_ID",
+    "cube_structure_item_id" : "BIRD_PRTCTN_ARRNGMNT_RL_IL_1__PRTCTN_ARRNGMNT_ID",
     "cube_structure_id" : "BIRD_PRTCTN_ARRNGMNT_RL_IL_1",
-    "cube_variable_code" : "PRTCTN_ID",
-    "variable_id" : "PRTCTN_ID",
+    "cube_variable_code" : "PRTCTN_ARRNGMNT_ID",
+    "variable_id" : "PRTCTN_ARRNGMNT_ID",
     "role" : "D",
     "order" : "4",
     "subdomain_id" : "STRNG_120_ID",
@@ -85,7 +85,7 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "An identifier applied by the reporting agent to uniquely identify each protection used to secure the instrument. Each protection must have one protection identifier. This value will not change over time and cannot be used as the protection identifier for any other protection.",
+    "description" : "An identifier to univocally identify each protection arragement.",
     "is_implemented" : "true"
   }, {
     "cube_structure_item_id" : "BIRD_PRTCTN_ARRNGMNT_RL_IL_1__PRTCTN_ARRNGMNT_RL_TYP",

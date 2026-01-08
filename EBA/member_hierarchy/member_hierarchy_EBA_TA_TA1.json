@@ -29,24 +29,15 @@
     "member_id" : "EBA_TA_EBA_x11",
     "level" : "2",
     "parent_member_id" : "EBA_TA_EBA_x0",
-    "comparator" : null,
+    "comparator" : ">=",
     "operator" : "+",
-    "valid_from" : "1970-01-01",
+    "valid_from" : "1900-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_TA_TA1",
     "member_id" : "EBA_TA_EBA_x11",
     "level" : "2",
     "parent_member_id" : "EBA_TA_EBA_x0",
-    "comparator" : ">=",
-    "operator" : "+",
-    "valid_from" : "1900-01-01",
-    "valid_to" : "9999-12-31"
-  }, {
-    "member_hierarchy_id" : "EBA_TA_TA1",
-    "member_id" : "EBA_TA_EBA_x12",
-    "level" : "2",
-    "parent_member_id" : "EBA_TA_EBA_x0",
     "comparator" : null,
     "operator" : "+",
     "valid_from" : "1970-01-01",
@@ -62,7 +53,7 @@
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_TA_TA1",
-    "member_id" : "EBA_TA_EBA_x13",
+    "member_id" : "EBA_TA_EBA_x12",
     "level" : "2",
     "parent_member_id" : "EBA_TA_EBA_x0",
     "comparator" : null,
@@ -77,6 +68,15 @@
     "comparator" : ">=",
     "operator" : "+",
     "valid_from" : "1900-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "member_hierarchy_id" : "EBA_TA_TA1",
+    "member_id" : "EBA_TA_EBA_x13",
+    "level" : "2",
+    "parent_member_id" : "EBA_TA_EBA_x0",
+    "comparator" : null,
+    "operator" : "+",
+    "valid_from" : "1970-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_TA_TA1",
@@ -101,18 +101,18 @@
     "member_id" : "EBA_TA_EBA_x29",
     "level" : "2",
     "parent_member_id" : "EBA_TA_EBA_x0",
-    "comparator" : null,
+    "comparator" : ">=",
     "operator" : "+",
-    "valid_from" : "1970-01-01",
+    "valid_from" : "1900-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_TA_TA1",
     "member_id" : "EBA_TA_EBA_x29",
     "level" : "2",
     "parent_member_id" : "EBA_TA_EBA_x0",
-    "comparator" : ">=",
+    "comparator" : null,
     "operator" : "+",
-    "valid_from" : "1900-01-01",
+    "valid_from" : "1970-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_TA_TA1",

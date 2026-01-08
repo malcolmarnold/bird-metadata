@@ -88,10 +88,10 @@
     "description" : "Organisation accounting standard",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_ORGNSTN_RSK_DT_LDM_1__PD",
+    "cube_structure_item_id" : "BIRD_ORGNSTN_RSK_DT_LDM_1__PD_ANCRDT",
     "cube_structure_id" : "BIRD_ORGNSTN_RSK_DT_LDM_1",
-    "cube_variable_code" : "PD",
-    "variable_id" : "PD",
+    "cube_variable_code" : "PD_ANCRDT",
+    "variable_id" : "PD_ANCRDT",
     "role" : "O",
     "order" : "5",
     "subdomain_id" : "RL_0TO1_6D",
@@ -101,7 +101,7 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "The counterparty’s probability of default over one year determined in accordance with Articles 160, 163, 179 and 180 of Regulation (EU) No 575/2013.",
+    "description" : "Probability of default according to AnaCredit.\nThe counterparty's probability of default over one year, determined in accordance with Articles 160, 163, 179 and 180 of Regulation (EU) No 575/2013.",
     "is_implemented" : "true"
   } ]
 }

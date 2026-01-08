@@ -31,7 +31,7 @@
     "parent_member_id" : "EBA_MC_EBA_x156",
     "comparator" : "=",
     "operator" : "+",
-    "valid_from" : "1970-01-01",
+    "valid_from" : "1900-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_MC_MC130",
@@ -40,15 +40,6 @@
     "parent_member_id" : "EBA_MC_EBA_x156",
     "comparator" : "=",
     "operator" : "+",
-    "valid_from" : "1900-01-01",
-    "valid_to" : "9999-12-31"
-  }, {
-    "member_hierarchy_id" : "EBA_MC_MC130",
-    "member_id" : "EBA_MC_EBA_x19",
-    "level" : "3",
-    "parent_member_id" : "EBA_MC_EBA_x189",
-    "comparator" : "=",
-    "operator" : "+",
     "valid_from" : "1970-01-01",
     "valid_to" : "9999-12-31"
   }, {
@@ -62,10 +53,10 @@
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_MC_MC130",
-    "member_id" : "EBA_MC_EBA_x233",
-    "level" : "4",
-    "parent_member_id" : "EBA_MC_EBA_x19",
-    "comparator" : null,
+    "member_id" : "EBA_MC_EBA_x19",
+    "level" : "3",
+    "parent_member_id" : "EBA_MC_EBA_x189",
+    "comparator" : "=",
     "operator" : "+",
     "valid_from" : "1970-01-01",
     "valid_to" : "9999-12-31"
@@ -80,9 +71,9 @@
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_MC_MC130",
-    "member_id" : "EBA_MC_EBA_x244",
-    "level" : "3",
-    "parent_member_id" : "EBA_MC_EBA_x189",
+    "member_id" : "EBA_MC_EBA_x233",
+    "level" : "4",
+    "parent_member_id" : "EBA_MC_EBA_x19",
     "comparator" : null,
     "operator" : "+",
     "valid_from" : "1970-01-01",
@@ -98,9 +89,9 @@
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_MC_MC130",
-    "member_id" : "EBA_MC_EBA_x314",
-    "level" : "4",
-    "parent_member_id" : "EBA_MC_EBA_x19",
+    "member_id" : "EBA_MC_EBA_x244",
+    "level" : "3",
+    "parent_member_id" : "EBA_MC_EBA_x189",
     "comparator" : null,
     "operator" : "+",
     "valid_from" : "1970-01-01",
@@ -113,6 +104,15 @@
     "comparator" : ">=",
     "operator" : "+",
     "valid_from" : "1900-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "member_hierarchy_id" : "EBA_MC_MC130",
+    "member_id" : "EBA_MC_EBA_x314",
+    "level" : "4",
+    "parent_member_id" : "EBA_MC_EBA_x19",
+    "comparator" : null,
+    "operator" : "+",
+    "valid_from" : "1970-01-01",
     "valid_to" : "9999-12-31"
   }, {
     "member_hierarchy_id" : "EBA_MC_MC130",

@@ -1,9 +1,9 @@
 {
   "maintenance_agency_id" : "ECB",
   "cube_structure_id" : "BIRD_DPST_DPST_TKNG_CRPRTN_ASSGNMNT_LDM_1",
-  "name" : "Deposit Deposit taking corporation assignment",
+  "name" : "Deposit Deposit-taking corporation assignment",
   "code" : "BIRD_DPST_DPST_TKNG_CRPRTN_ASSGNMNT_LDM",
-  "description" : "A Deposit Deposit taking corporation assignment is the combination of a Deposit and a Deposit taking corporation that indicates which Deposit is provided by which Deposit taking corporation.",
+  "description" : "A Deposit Deposit-taking corporation assignment is the combination of a Deposit and a Deposit-taking corporation that indicates which Deposit is provided by which Deposit-taking corporation.",
   "valid_from" : "2023-07-01",
   "valid_to" : "9999-12-31",
   "version" : "1",
@@ -40,10 +40,10 @@
     "description" : "Identifier of the reporting agent.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_DPST_DPST_TKNG_CRPRTN_ASSGNMNT_LDM_1__DPST_INSTRMNT_ID",
+    "cube_structure_item_id" : "BIRD_DPST_DPST_TKNG_CRPRTN_ASSGNMNT_LDM_1__DPST_ID",
     "cube_structure_id" : "BIRD_DPST_DPST_TKNG_CRPRTN_ASSGNMNT_LDM_1",
-    "cube_variable_code" : "DPST_INSTRMNT_ID",
-    "variable_id" : "DPST_INSTRMNT_ID",
+    "cube_variable_code" : "DPST_ID",
+    "variable_id" : "DPST_ID",
     "role" : "D",
     "order" : "2",
     "subdomain_id" : "STRNG_120_ID",
@@ -53,7 +53,7 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "The instrument identifier of the involved deposit.",
+    "description" : "An identifier applied by the reporting agent to uniquely identify each instrument under a single contract. Each instrument must have one instrument identifier. This value will not change over time and cannot be used as the instrument identifier for any other instrument under the same contract.",
     "is_implemented" : "true"
   }, {
     "cube_structure_item_id" : "BIRD_DPST_DPST_TKNG_CRPRTN_ASSGNMNT_LDM_1__DPST_ACCNTNG_CNSLDTN_LVL",
@@ -182,6 +182,38 @@
     "is_flow" : "false",
     "is_mandatory" : "true",
     "description" : "Deposit taking corporation accounting standard",
+    "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_DPST_DPST_TKNG_CRPRTN_ASSGNMNT_LDM_1__JNT_LBLTY_AMNT",
+    "cube_structure_id" : "BIRD_DPST_DPST_TKNG_CRPRTN_ASSGNMNT_LDM_1",
+    "cube_variable_code" : "JNT_LBLTY_AMNT",
+    "variable_id" : "JNT_LBLTY_AMNT",
+    "role" : "O",
+    "order" : "11",
+    "subdomain_id" : "MNTRY_NN_NGTV_2D",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "true",
+    "description" : "Outstanding nominal amount for which each debtor is liable in relation to a single instrument where there are two or more debtors.",
+    "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_DPST_DPST_TKNG_CRPRTN_ASSGNMNT_LDM_1__MN_DPST_DPST_TKNG_CRPRTN_INDCTR",
+    "cube_structure_id" : "BIRD_DPST_DPST_TKNG_CRPRTN_ASSGNMNT_LDM_1",
+    "cube_variable_code" : "MN_DPST_DPST_TKNG_CRPRTN_INDCTR",
+    "variable_id" : "MN_DPST_DPST_TKNG_CRPRTN_INDCTR",
+    "role" : "O",
+    "order" : "12",
+    "subdomain_id" : "MN_DPST_TKNG_CRPRTN_INDCTR",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "true",
+    "description" : "An indicator specifying if a debtor is the main debtor.",
     "is_implemented" : "true"
   } ]
 }

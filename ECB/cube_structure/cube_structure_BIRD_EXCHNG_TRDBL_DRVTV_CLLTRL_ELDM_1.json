@@ -168,10 +168,10 @@
     "description" : "An identifier to uniquely identify each security.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_EXCHNG_TRDBL_DRVTV_CLLTRL_ELDM_1__FV",
+    "cube_structure_item_id" : "BIRD_EXCHNG_TRDBL_DRVTV_CLLTRL_ELDM_1__FV_AMNT_CLLTRL",
     "cube_structure_id" : "BIRD_EXCHNG_TRDBL_DRVTV_CLLTRL_ELDM_1",
-    "cube_variable_code" : "FV",
-    "variable_id" : "FV",
+    "cube_variable_code" : "FV_AMNT_CLLTRL",
+    "variable_id" : "FV_AMNT_CLLTRL",
     "role" : "O",
     "order" : "10",
     "subdomain_id" : "MNTRY",
@@ -181,7 +181,7 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "Fair value as defined in IFRS 13.9.",
+    "description" : "Fair value of the collateral as defined in IFRS 13.9.",
     "is_implemented" : "true"
   } ]
 }

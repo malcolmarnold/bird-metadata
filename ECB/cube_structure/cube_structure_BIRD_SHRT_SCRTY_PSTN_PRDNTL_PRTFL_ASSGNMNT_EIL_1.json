@@ -72,28 +72,12 @@
     "description" : "Accounting standard",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_EIL_1__SCRTY_ID",
-    "cube_structure_id" : "BIRD_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_EIL_1",
-    "cube_variable_code" : "SCRTY_ID",
-    "variable_id" : "SCRTY_ID",
-    "role" : "D",
-    "order" : "4",
-    "subdomain_id" : "STRNG_RSTRCTD_ID",
-    "variable_set_id" : null,
-    "member_id" : null,
-    "dimension_type" : null,
-    "attribute_associated_variable" : null,
-    "is_flow" : "false",
-    "is_mandatory" : "true",
-    "description" : "An identifier to uniquely identify each security.",
-    "is_implemented" : "true"
-  }, {
     "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_EIL_1__INVSTR_PRTY_RL_TYP",
     "cube_structure_id" : "BIRD_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_EIL_1",
     "cube_variable_code" : "INVSTR_PRTY_RL_TYP",
     "variable_id" : "INVSTR_PRTY_RL_TYP",
     "role" : "D",
-    "order" : "5",
+    "order" : "4",
     "subdomain_id" : "TYP_PRTY_RL_INPT",
     "variable_set_id" : null,
     "member_id" : null,
@@ -109,8 +93,8 @@
     "cube_variable_code" : "INVSTR_PRTY_ID",
     "variable_id" : "INVSTR_PRTY_ID",
     "role" : "D",
-    "order" : "6",
-    "subdomain_id" : "STRNG_RSTRCTD_ID",
+    "order" : "5",
+    "subdomain_id" : "STRNG_120_ID",
     "variable_set_id" : null,
     "member_id" : null,
     "dimension_type" : null,
@@ -125,7 +109,7 @@
     "cube_variable_code" : "PRDNTL_PRTFL_TYP",
     "variable_id" : "PRDNTL_PRTFL_TYP",
     "role" : "D",
-    "order" : "7",
+    "order" : "6",
     "subdomain_id" : "PRDNTL_PRTFL",
     "variable_set_id" : null,
     "member_id" : null,
@@ -134,6 +118,22 @@
     "is_flow" : "false",
     "is_mandatory" : "true",
     "description" : "A discriminator to distinguish between trading and banking (or non-trading) book.",
+    "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_EIL_1__SCRTY_ID",
+    "cube_structure_id" : "BIRD_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_EIL_1",
+    "cube_variable_code" : "SCRTY_ID",
+    "variable_id" : "SCRTY_ID",
+    "role" : "D",
+    "order" : "7",
+    "subdomain_id" : "STRNG_RSTRCTD_ID",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "true",
+    "description" : "An identifier to uniquely identify each security.",
     "is_implemented" : "true"
   }, {
     "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_EIL_1__SHRT_PSTN_ACCNTNG_CLSSFCTN",
@@ -152,10 +152,10 @@
     "description" : "Short position accounting classification is the accounting classification applicabile to Short trading book security positions. \n\nNote: this is derived from the fact that the Short trading book security position and the applicable accounting standard (IFRS vs nGAAP).",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_EIL_1__TYP_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT",
+    "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_EIL_1__SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_TYP",
     "cube_structure_id" : "BIRD_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_EIL_1",
-    "cube_variable_code" : "TYP_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT",
-    "variable_id" : "TYP_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT",
+    "cube_variable_code" : "SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_TYP",
+    "variable_id" : "SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_TYP",
     "role" : "O",
     "order" : "9",
     "subdomain_id" : "TYP_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_INPT",
@@ -165,13 +165,13 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "Type of short position prudential portfolio assignment",
+    "description" : "Short security position Prudential portfolio assignment type distinguishes Short security position Prudential portfolio assignments between those for the Trading book and those for the Banking book",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_EIL_1__HRCTS_TRDNG_PSTNS_FV",
+    "cube_structure_item_id" : "BIRD_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_EIL_1__HRCTS_TRDNG_PSTN_FV",
     "cube_structure_id" : "BIRD_SHRT_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT_EIL_1",
-    "cube_variable_code" : "HRCTS_TRDNG_PSTNS_FV",
-    "variable_id" : "HRCTS_TRDNG_PSTNS_FV",
+    "cube_variable_code" : "HRCTS_TRDNG_PSTN_FV",
+    "variable_id" : "HRCTS_TRDNG_PSTN_FV",
     "role" : "O",
     "order" : "10",
     "subdomain_id" : "MNTRY_NN_NGTV_2D",
@@ -181,7 +181,7 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "false",
-    "description" : "Haircut for trading position valued at fair value for the Balance sheet recognised financial asset instrument according to national general accepted accounting principles (nGAAP). \nAccording to Annex V (5.29):\nWhere applicable under national GAAP based on BAD, ‘Haircuts for trading positions valued at fair value’ shall be reported. The haircuts decrease the value of trading assets and increase the value of trading liabilities.",
+    "description" : "Haircut for trading position valued at fair value for the Balance sheet recognised financial asset instrument according to national general accepted accounting principles (nGAAP). \nAccording to Annex V (5.29):\nWhere applicable under national GAAP based on BAD, â€˜Haircuts for trading positions valued at fair valueâ€™ shall be reported. The haircuts decrease the value of trading assets and increase the value of trading liabilities.",
     "is_implemented" : "true"
   } ]
 }

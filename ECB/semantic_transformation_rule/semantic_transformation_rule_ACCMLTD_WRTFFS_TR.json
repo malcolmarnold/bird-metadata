@@ -6,7 +6,7 @@
   "name" : "Accumulated write-off derivation rule",
   "code" : "ACCMLTD_WRTFFS_TR",
   "description" : "This derivation rule aims to obtain the Accumulated write-off from its building blocks.",
-  "algorithm" : "SET ACCMLTD_TTL_WRTFFS = \n      CASE\n        WHEN GRSS_CRRYNG_AMNT = 0 AND CRRYNG_AMNT = 0 THEN ACCMLTD_WRTFFS\n        ELSE N/A\n      END;\n\n    SET ACCMLTD_PRTL_WRTFFS = \n      CASE\n        WHEN CRRYNG_AMNT <> 0 THEN ACCMLTD_WRTFFS\n        ELSE N/A\n      END;",
+  "algorithm" : "SET ACCMLTD_TTL_WRTFFS = \n  CASE\n    WHEN GRSS_CRRYNG_AMNT = 0 AND CRRYNG_AMNT = 0 THEN ACCMLTD_WRTFFS\n    ELSE N/A\n  END;\n\nSET ACCMLTD_PRTL_WRTFFS = \n  CASE\n    WHEN CRRYNG_AMNT <> 0 THEN ACCMLTD_WRTFFS\n    ELSE N/A\n  END;",
   "valid_from" : "2024-02-28",
   "valid_to" : "9999-12-31",
   "logical_transformation_rule" : [ {

@@ -8,10 +8,10 @@
   "valid_to" : "9999-12-31",
   "version" : "1",
   "cube_structure_item" : [ {
-    "cube_structure_item_id" : "BIRD_OFF_BLNC_SHT_ITM_RCVD_INSTRMNT_LDM_1__DT_RFRNC",
+    "cube_structure_item_id" : "BIRD_OFF_BLNC_SHT_ITM_RCVD_INSTRMNT_LDM_1__INSTRMNT_RFRNC_DT",
     "cube_structure_id" : "BIRD_OFF_BLNC_SHT_ITM_RCVD_INSTRMNT_LDM_1",
-    "cube_variable_code" : "DT_RFRNC",
-    "variable_id" : "DT_RFRNC",
+    "cube_variable_code" : "INSTRMNT_RFRNC_DT",
+    "variable_id" : "INSTRMNT_RFRNC_DT",
     "role" : "D",
     "order" : "0",
     "subdomain_id" : "DT_FLL",
@@ -21,13 +21,13 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "Reporting agents shall report credit data as recorded on the following reporting reference dates: (a) for monthly transmissions, on the last day of each month; (b) for quarterly transmissions, on the last day of March, June, September and December.",
+    "description" : "The date the data refers to.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_OFF_BLNC_SHT_ITM_RCVD_INSTRMNT_LDM_1__RPRTNG_AGNT_ID",
+    "cube_structure_item_id" : "BIRD_OFF_BLNC_SHT_ITM_RCVD_INSTRMNT_LDM_1__INSTRMNT_RPRTNG_AGNT_ID",
     "cube_structure_id" : "BIRD_OFF_BLNC_SHT_ITM_RCVD_INSTRMNT_LDM_1",
-    "cube_variable_code" : "RPRTNG_AGNT_ID",
-    "variable_id" : "RPRTNG_AGNT_ID",
+    "cube_variable_code" : "INSTRMNT_RPRTNG_AGNT_ID",
+    "variable_id" : "INSTRMNT_RPRTNG_AGNT_ID",
     "role" : "D",
     "order" : "1",
     "subdomain_id" : "STRNG_RSTRCTD_ID",
@@ -37,7 +37,7 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "Reporting agent identifier",
+    "description" : "Identifier of the reporting agent.",
     "is_implemented" : "true"
   }, {
     "cube_structure_item_id" : "BIRD_OFF_BLNC_SHT_ITM_RCVD_INSTRMNT_LDM_1__INSTRMNT_ACCNTNG_CNSLDTN_LVL",

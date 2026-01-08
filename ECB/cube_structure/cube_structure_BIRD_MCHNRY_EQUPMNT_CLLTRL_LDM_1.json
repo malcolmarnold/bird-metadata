@@ -87,5 +87,37 @@
     "is_mandatory" : "true",
     "description" : "An identifier to uniquely identify each collateral.",
     "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_MCHNRY_EQUPMNT_CLLTRL_LDM_1__TYP_PRTCTN_VL_APPRCH",
+    "cube_structure_id" : "BIRD_MCHNRY_EQUPMNT_CLLTRL_LDM_1",
+    "cube_variable_code" : "TYP_PRTCTN_VL_APPRCH",
+    "variable_id" : "TYP_PRTCTN_VL_APPRCH",
+    "role" : "O",
+    "order" : "5",
+    "subdomain_id" : "PRTCTN_VLTN_APPRCH",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "true",
+    "description" : "Type of protection valuation approach.",
+    "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_MCHNRY_EQUPMNT_CLLTRL_LDM_1__FV_AMNT_CLLTRL",
+    "cube_structure_id" : "BIRD_MCHNRY_EQUPMNT_CLLTRL_LDM_1",
+    "cube_variable_code" : "FV_AMNT_CLLTRL",
+    "variable_id" : "FV_AMNT_CLLTRL",
+    "role" : "O",
+    "order" : "6",
+    "subdomain_id" : "MNTRY",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "false",
+    "description" : "Fair value of the collateral as defined in IFRS 13.9.",
+    "is_implemented" : "true"
   } ]
 }

@@ -8,10 +8,10 @@
   "valid_to" : "9999-12-31",
   "version" : "1",
   "cube_structure_item" : [ {
-    "cube_structure_item_id" : "BIRD_CSH_HND_IL_1__DT_RFRNC",
+    "cube_structure_item_id" : "BIRD_CSH_HND_IL_1__CSH_HND_RFRNC_DT",
     "cube_structure_id" : "BIRD_CSH_HND_IL_1",
-    "cube_variable_code" : "DT_RFRNC",
-    "variable_id" : "DT_RFRNC",
+    "cube_variable_code" : "CSH_HND_RFRNC_DT",
+    "variable_id" : "CSH_HND_RFRNC_DT",
     "role" : "D",
     "order" : "0",
     "subdomain_id" : "DT_FLL",
@@ -21,13 +21,13 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "Reporting agents shall report credit data as recorded on the following reporting reference dates: (a) for monthly transmissions, on the last day of each month; (b) for quarterly transmissions, on the last day of March, June, September and December.",
+    "description" : "The date the data refers to.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_CSH_HND_IL_1__RPRTNG_AGNT_ID",
+    "cube_structure_item_id" : "BIRD_CSH_HND_IL_1__CSH_HND_RPRTNG_AGNT_ID",
     "cube_structure_id" : "BIRD_CSH_HND_IL_1",
-    "cube_variable_code" : "RPRTNG_AGNT_ID",
-    "variable_id" : "RPRTNG_AGNT_ID",
+    "cube_variable_code" : "CSH_HND_RPRTNG_AGNT_ID",
+    "variable_id" : "CSH_HND_RPRTNG_AGNT_ID",
     "role" : "D",
     "order" : "1",
     "subdomain_id" : "STRNG_RSTRCTD_ID",
@@ -37,13 +37,13 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "Reporting agent identifier",
+    "description" : "Identifier of the reporting agent.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_CSH_HND_IL_1__ACCNTNG_CNSLDTN_LVL",
+    "cube_structure_item_id" : "BIRD_CSH_HND_IL_1__CSH_HND_ACCNTNG_CNSLDTN_LVL",
     "cube_structure_id" : "BIRD_CSH_HND_IL_1",
-    "cube_variable_code" : "ACCNTNG_CNSLDTN_LVL",
-    "variable_id" : "ACCNTNG_CNSLDTN_LVL",
+    "cube_variable_code" : "CSH_HND_ACCNTNG_CNSLDTN_LVL",
+    "variable_id" : "CSH_HND_ACCNTNG_CNSLDTN_LVL",
     "role" : "D",
     "order" : "2",
     "subdomain_id" : "ACCNTNG_CNSLDTN_LVL",
@@ -56,10 +56,10 @@
     "description" : "Accounting consolidation level is the level on which the accounting is consolidated, Solo or group.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_CSH_HND_IL_1__ACCNTNG_STNDRD",
+    "cube_structure_item_id" : "BIRD_CSH_HND_IL_1__CSH_HND_ACCNTNG_STNDRD",
     "cube_structure_id" : "BIRD_CSH_HND_IL_1",
-    "cube_variable_code" : "ACCNTNG_STNDRD",
-    "variable_id" : "ACCNTNG_STNDRD",
+    "cube_variable_code" : "CSH_HND_ACCNTNG_STNDRD",
+    "variable_id" : "CSH_HND_ACCNTNG_STNDRD",
     "role" : "D",
     "order" : "3",
     "subdomain_id" : "ACCNTNG_FRMWRK",
@@ -69,7 +69,7 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "Accounting standard",
+    "description" : "Cash on hand accounting standard",
     "is_implemented" : "true"
   }, {
     "cube_structure_item_id" : "BIRD_CSH_HND_IL_1__CRRNCY",

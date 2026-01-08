@@ -8,10 +8,10 @@
   "valid_to" : "9999-12-31",
   "version" : "1",
   "cube_structure_item" : [ {
-    "cube_structure_item_id" : "BIRD_PRTNR_ENTRPRS_ASSGNMNT_ELDM_1__DT_RFRNC",
+    "cube_structure_item_id" : "BIRD_PRTNR_ENTRPRS_ASSGNMNT_ELDM_1__CNTRL_BNK_PRVT_SCTR_CMPNY_PRTY_RFRNC_DT",
     "cube_structure_id" : "BIRD_PRTNR_ENTRPRS_ASSGNMNT_ELDM_1",
-    "cube_variable_code" : "DT_RFRNC",
-    "variable_id" : "DT_RFRNC",
+    "cube_variable_code" : "CNTRL_BNK_PRVT_SCTR_CMPNY_PRTY_RFRNC_DT",
+    "variable_id" : "CNTRL_BNK_PRVT_SCTR_CMPNY_PRTY_RFRNC_DT",
     "role" : "D",
     "order" : "0",
     "subdomain_id" : "DT_FLL",
@@ -21,13 +21,13 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "Reporting agents shall report credit data as recorded on the following reporting reference dates: (a) for monthly transmissions, on the last day of each month; (b) for quarterly transmissions, on the last day of March, June, September and December.",
+    "description" : "The date the data refers to.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_PRTNR_ENTRPRS_ASSGNMNT_ELDM_1__RPRTNG_AGNT_ID",
+    "cube_structure_item_id" : "BIRD_PRTNR_ENTRPRS_ASSGNMNT_ELDM_1__CNTRL_BNK_PRVT_SCTR_CMPNY_RPRTNG_AGNT_ID",
     "cube_structure_id" : "BIRD_PRTNR_ENTRPRS_ASSGNMNT_ELDM_1",
-    "cube_variable_code" : "RPRTNG_AGNT_ID",
-    "variable_id" : "RPRTNG_AGNT_ID",
+    "cube_variable_code" : "CNTRL_BNK_PRVT_SCTR_CMPNY_RPRTNG_AGNT_ID",
+    "variable_id" : "CNTRL_BNK_PRVT_SCTR_CMPNY_RPRTNG_AGNT_ID",
     "role" : "D",
     "order" : "1",
     "subdomain_id" : "STRNG_RSTRCTD_ID",
@@ -37,7 +37,7 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "Reporting agent identifier",
+    "description" : "Identifier of the reporting agent.",
     "is_implemented" : "true"
   }, {
     "cube_structure_item_id" : "BIRD_PRTNR_ENTRPRS_ASSGNMNT_ELDM_1__CNTR_BNK_PRVT_SCTR_CMPNY_PRTY_ID",
@@ -184,10 +184,10 @@
     "description" : "Partner enterprise accounting standard",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_PRTNR_ENTRPRS_ASSGNMNT_ELDM_1__VTNG_RGHT",
+    "cube_structure_item_id" : "BIRD_PRTNR_ENTRPRS_ASSGNMNT_ELDM_1__PRCNTG_INTRST_CPTL_VTNG_RGHT",
     "cube_structure_id" : "BIRD_PRTNR_ENTRPRS_ASSGNMNT_ELDM_1",
-    "cube_variable_code" : "VTNG_RGHT",
-    "variable_id" : "VTNG_RGHT",
+    "cube_variable_code" : "PRCNTG_INTRST_CPTL_VTNG_RGHT",
+    "variable_id" : "PRCNTG_INTRST_CPTL_VTNG_RGHT",
     "role" : "O",
     "order" : "11",
     "subdomain_id" : "RL_0TO1_6D",
@@ -197,7 +197,7 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "Percentages of voting rights associated to the ownership instruments held by the institution as of the reference date.",
+    "description" : "Percentage interest in the capital or voting rights (whichever is greater).",
     "is_implemented" : "true"
   } ]
 }

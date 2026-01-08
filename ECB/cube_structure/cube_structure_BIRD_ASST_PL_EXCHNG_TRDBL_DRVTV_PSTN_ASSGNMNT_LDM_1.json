@@ -360,10 +360,10 @@
     "description" : "An identifier to uniquely identify each asset pool.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_ASST_PL_EXCHNG_TRDBL_DRVTV_PSTN_ASSGNMNT_LDM_1__NTNL_AMNT",
+    "cube_structure_item_id" : "BIRD_ASST_PL_EXCHNG_TRDBL_DRVTV_PSTN_ASSGNMNT_LDM_1__MRKT_VL",
     "cube_structure_id" : "BIRD_ASST_PL_EXCHNG_TRDBL_DRVTV_PSTN_ASSGNMNT_LDM_1",
-    "cube_variable_code" : "NTNL_AMNT",
-    "variable_id" : "NTNL_AMNT",
+    "cube_variable_code" : "MRKT_VL",
+    "variable_id" : "MRKT_VL",
     "role" : "O",
     "order" : "22",
     "subdomain_id" : "MNTRY_NN_NGTV_2D",
@@ -373,7 +373,7 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "The notional amount on a financial instrument is the nominal or face amount that is used to calculate payments made on that instrument.",
+    "description" : "The market value of an object.",
     "is_implemented" : "true"
   } ]
 }

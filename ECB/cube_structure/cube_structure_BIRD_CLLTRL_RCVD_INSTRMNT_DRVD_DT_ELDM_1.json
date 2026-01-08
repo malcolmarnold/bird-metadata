@@ -120,12 +120,28 @@
     "description" : "Collateral instrument reuse indicator distinguishes between Collateral received instruments that are reused as Collateral given instruments and those that are not reused.",
     "is_implemented" : "true"
   }, {
+    "cube_structure_item_id" : "BIRD_CLLTRL_RCVD_INSTRMNT_DRVD_DT_ELDM_1__PRTCTN_VL",
+    "cube_structure_id" : "BIRD_CLLTRL_RCVD_INSTRMNT_DRVD_DT_ELDM_1",
+    "cube_variable_code" : "PRTCTN_VL",
+    "variable_id" : "PRTCTN_VL",
+    "role" : "O",
+    "order" : "7",
+    "subdomain_id" : "MNTRY_NN_NGTV_2D",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "true",
+    "description" : null,
+    "is_implemented" : "true"
+  }, {
     "cube_structure_item_id" : "BIRD_CLLTRL_RCVD_INSTRMNT_DRVD_DT_ELDM_1__ASST_ENCMBRNC_RSDL_MTRTY_BND",
     "cube_structure_id" : "BIRD_CLLTRL_RCVD_INSTRMNT_DRVD_DT_ELDM_1",
     "cube_variable_code" : "ASST_ENCMBRNC_RSDL_MTRTY_BND",
     "variable_id" : "ASST_ENCMBRNC_RSDL_MTRTY_BND",
     "role" : "O",
-    "order" : "7",
+    "order" : "8",
     "subdomain_id" : "RSDL_MTRTY_BND",
     "variable_set_id" : null,
     "member_id" : null,
@@ -134,6 +150,22 @@
     "is_flow" : "false",
     "is_mandatory" : "true",
     "description" : "Asset encumbrance residual maturity band divides the remaining maturity of the asset into the specific maturity band applicable to asset encumbrance reporting.",
+    "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_CLLTRL_RCVD_INSTRMNT_DRVD_DT_ELDM_1__PRTCTN_VL_TYP",
+    "cube_structure_id" : "BIRD_CLLTRL_RCVD_INSTRMNT_DRVD_DT_ELDM_1",
+    "cube_variable_code" : "PRTCTN_VL_TYP",
+    "variable_id" : "PRTCTN_VL_TYP",
+    "role" : "O",
+    "order" : "9",
+    "subdomain_id" : "PRTCTN_VL_TYP",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "true",
+    "description" : "Protection value type",
     "is_implemented" : "true"
   } ]
 }

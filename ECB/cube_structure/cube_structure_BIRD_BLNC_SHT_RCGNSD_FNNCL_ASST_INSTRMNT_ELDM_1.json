@@ -8,10 +8,10 @@
   "valid_to" : "9999-12-31",
   "version" : "1",
   "cube_structure_item" : [ {
-    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ELDM_1__DT_RFRNC",
+    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ELDM_1__INSTRMNT_RFRNC_DT",
     "cube_structure_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ELDM_1",
-    "cube_variable_code" : "DT_RFRNC",
-    "variable_id" : "DT_RFRNC",
+    "cube_variable_code" : "INSTRMNT_RFRNC_DT",
+    "variable_id" : "INSTRMNT_RFRNC_DT",
     "role" : "D",
     "order" : "0",
     "subdomain_id" : "DT_FLL",
@@ -21,13 +21,13 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "Reporting agents shall report credit data as recorded on the following reporting reference dates: (a) for monthly transmissions, on the last day of each month; (b) for quarterly transmissions, on the last day of March, June, September and December.",
+    "description" : "The date the data refers to.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ELDM_1__RPRTNG_AGNT_ID",
+    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ELDM_1__INSTRMNT_RPRTNG_AGNT_ID",
     "cube_structure_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ELDM_1",
-    "cube_variable_code" : "RPRTNG_AGNT_ID",
-    "variable_id" : "RPRTNG_AGNT_ID",
+    "cube_variable_code" : "INSTRMNT_RPRTNG_AGNT_ID",
+    "variable_id" : "INSTRMNT_RPRTNG_AGNT_ID",
     "role" : "D",
     "order" : "1",
     "subdomain_id" : "STRNG_RSTRCTD_ID",
@@ -37,7 +37,7 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : "Reporting agent identifier",
+    "description" : "Identifier of the reporting agent.",
     "is_implemented" : "true"
   }, {
     "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ELDM_1__INSTRMNT_ACCNTNG_CNSLDTN_LVL",
@@ -296,10 +296,10 @@
     "description" : "A discriminator to distinguish between trading and banking (or non-trading) book.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ELDM_1__BLNC_SHT_RCGNSD_FFNCL_ASST_INSTRMNT_FR_VL_TYP",
+    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ELDM_1__BLNC_SHT_RCGNSD_FNCL_ASST_INSTRMNT_FR_VL_TYP",
     "cube_structure_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ELDM_1",
-    "cube_variable_code" : "BLNC_SHT_RCGNSD_FFNCL_ASST_INSTRMNT_FR_VL_TYP",
-    "variable_id" : "BLNC_SHT_RCGNSD_FFNCL_ASST_INSTRMNT_FR_VL_TYP",
+    "cube_variable_code" : "BLNC_SHT_RCGNSD_FNCL_ASST_INSTRMNT_FR_VL_TYP",
+    "variable_id" : "BLNC_SHT_RCGNSD_FNCL_ASST_INSTRMNT_FR_VL_TYP",
     "role" : "O",
     "order" : "18",
     "subdomain_id" : "BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_FR_VL_TYP",
@@ -326,6 +326,38 @@
     "is_flow" : "false",
     "is_mandatory" : "true",
     "description" : "Initial imapirment status is the impairment status, recorded in the beginning of the financial year or at the initial recognition of the impairment of the exposure after the beginning of the financial year.",
+    "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ELDM_1__IMPRMNT_ASSSSMNT_MTHD",
+    "cube_structure_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ELDM_1",
+    "cube_variable_code" : "IMPRMNT_ASSSSMNT_MTHD",
+    "variable_id" : "IMPRMNT_ASSSSMNT_MTHD",
+    "role" : "O",
+    "order" : "20",
+    "subdomain_id" : "IMPRMNT_ASSSSMNT_MTHD_ANCRDT_CLLCTN",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "true",
+    "description" : "The method by which the impairment is assessed, if the instrument is subject to impairment in accordance with applied accounting standards. Collective and individual methods are distinguished.",
+    "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ELDM_1__BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_TKN_PSSSSN_TYP",
+    "cube_structure_id" : "BIRD_BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_ELDM_1",
+    "cube_variable_code" : "BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_TKN_PSSSSN_TYP",
+    "variable_id" : "BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_TKN_PSSSSN_TYP",
+    "role" : "O",
+    "order" : "21",
+    "subdomain_id" : "BLNC_SHT_RCGNSD_FNNCL_ASST_INSTRMNT_TKN_PSSSSN_TYP",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "true",
+    "description" : "A discriminator to distinguish between Balance sheet recognised financial asset instrument obtained by taking possession and not obtained by taking into possesion",
     "is_implemented" : "true"
   } ]
 }

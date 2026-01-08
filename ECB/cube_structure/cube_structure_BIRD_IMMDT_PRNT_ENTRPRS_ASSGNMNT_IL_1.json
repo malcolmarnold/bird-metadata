@@ -136,10 +136,10 @@
     "description" : "An indicator specifying if the immediate parent is the immediate parent according to Regulation (EU) 867/2016, data attribute Immediate parent undertaking identifier; \"Counterparty identifier for the legal entity which is the immediate parent undertaking of the counterparty. If the counterparty has no parent undertaking, the counterparty identifier for the counterparty itself is to be reported. Parent undertaking has the same meaning as defined in Article 4(1)(15)(a) of Regulation (EU) No 575/2013.\".",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_IMMDT_PRNT_ENTRPRS_ASSGNMNT_IL_1__ACCMLTD_EQT_INTRST",
+    "cube_structure_item_id" : "BIRD_IMMDT_PRNT_ENTRPRS_ASSGNMNT_IL_1__PRCNTG_OWNRSHP",
     "cube_structure_id" : "BIRD_IMMDT_PRNT_ENTRPRS_ASSGNMNT_IL_1",
-    "cube_variable_code" : "ACCMLTD_EQT_INTRST",
-    "variable_id" : "ACCMLTD_EQT_INTRST",
+    "cube_variable_code" : "PRCNTG_OWNRSHP",
+    "variable_id" : "PRCNTG_OWNRSHP",
     "role" : "O",
     "order" : "8",
     "subdomain_id" : "RL_0TO1_6D",
@@ -149,7 +149,7 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "false",
-    "description" : "Accumulated equity interest (%)’ shall be the percentage of ownership instruments held by the institution as of the reference date FinRep Annex V 296",
+    "description" : "The percentage of ownership of the immediate parent as expressed in the Immediate parent assignment.",
     "is_implemented" : "true"
   } ]
 }

@@ -72,10 +72,10 @@
     "description" : "Rating grade credit quality distinguishes Central bank and private sector company according to the credit quality of their investment grade.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_RTNG_GRD_IL_1__TYP_RTNG_GRD",
+    "cube_structure_item_id" : "BIRD_RTNG_GRD_IL_1__RTNG_GRD_TYP",
     "cube_structure_id" : "BIRD_RTNG_GRD_IL_1",
-    "cube_variable_code" : "TYP_RTNG_GRD",
-    "variable_id" : "TYP_RTNG_GRD",
+    "cube_variable_code" : "RTNG_GRD_TYP",
+    "variable_id" : "RTNG_GRD_TYP",
     "role" : "O",
     "order" : "4",
     "subdomain_id" : "TYP_RTNG_GRD_INPT",
@@ -85,7 +85,7 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "true",
-    "description" : null,
+    "description" : "A discriminator to distinguish between different types of rating grades.",
     "is_implemented" : "true"
   } ]
 }

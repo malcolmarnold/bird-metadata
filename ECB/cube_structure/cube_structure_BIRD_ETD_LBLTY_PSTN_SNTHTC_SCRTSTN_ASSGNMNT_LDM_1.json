@@ -8,10 +8,10 @@
   "valid_to" : "9999-12-31",
   "version" : "1",
   "cube_structure_item" : [ {
-    "cube_structure_item_id" : "BIRD_ETD_LBLTY_PSTN_SNTHTC_SCRTSTN_ASSGNMNT_LDM_1__SCRTSTN_ID",
+    "cube_structure_item_id" : "BIRD_ETD_LBLTY_PSTN_SNTHTC_SCRTSTN_ASSGNMNT_LDM_1__SYNTHTC_SCRTSTN_ID",
     "cube_structure_id" : "BIRD_ETD_LBLTY_PSTN_SNTHTC_SCRTSTN_ASSGNMNT_LDM_1",
-    "cube_variable_code" : "SCRTSTN_ID",
-    "variable_id" : "SCRTSTN_ID",
+    "cube_variable_code" : "SYNTHTC_SCRTSTN_ID",
+    "variable_id" : "SYNTHTC_SCRTSTN_ID",
     "role" : "D",
     "order" : "0",
     "subdomain_id" : "STRNG_RSTRCTD_ID",
@@ -264,10 +264,10 @@
     "description" : "The buyer party role.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_ETD_LBLTY_PSTN_SNTHTC_SCRTSTN_ASSGNMNT_LDM_1__BYR_PRTY_ID",
+    "cube_structure_item_id" : "BIRD_ETD_LBLTY_PSTN_SNTHTC_SCRTSTN_ASSGNMNT_LDM_1__BYR_ID",
     "cube_structure_id" : "BIRD_ETD_LBLTY_PSTN_SNTHTC_SCRTSTN_ASSGNMNT_LDM_1",
-    "cube_variable_code" : "BYR_PRTY_ID",
-    "variable_id" : "BYR_PRTY_ID",
+    "cube_variable_code" : "BYR_ID",
+    "variable_id" : "BYR_ID",
     "role" : "D",
     "order" : "16",
     "subdomain_id" : "STRNG_120_ID",

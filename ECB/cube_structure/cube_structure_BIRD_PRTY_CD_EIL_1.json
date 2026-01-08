@@ -14,7 +14,7 @@
     "variable_id" : "PRTY_ID",
     "role" : "D",
     "order" : "0",
-    "subdomain_id" : "STRNG_RSTRCTD_ID",
+    "subdomain_id" : "STRNG_120_ID",
     "variable_set_id" : null,
     "member_id" : null,
     "dimension_type" : null,
@@ -104,10 +104,10 @@
     "description" : "A discriminator to distinguish between different types of party codes.",
     "is_implemented" : "true"
   }, {
-    "cube_structure_item_id" : "BIRD_PRTY_CD_EIL_1__PRTY_CD",
+    "cube_structure_item_id" : "BIRD_PRTY_CD_EIL_1__LEI",
     "cube_structure_id" : "BIRD_PRTY_CD_EIL_1",
-    "cube_variable_code" : "PRTY_CD",
-    "variable_id" : "PRTY_CD",
+    "cube_variable_code" : "LEI",
+    "variable_id" : "LEI",
     "role" : "O",
     "order" : "6",
     "subdomain_id" : "STRNG_ASCII_250",
@@ -117,7 +117,23 @@
     "attribute_associated_variable" : null,
     "is_flow" : "false",
     "is_mandatory" : "false",
-    "description" : "The party code.",
+    "description" : "Reference code in line with the International Organization for Standardization’s (ISO) 17442 standard",
+    "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_PRTY_CD_EIL_1__RIAD_CD",
+    "cube_structure_id" : "BIRD_PRTY_CD_EIL_1",
+    "cube_variable_code" : "RIAD_CD",
+    "variable_id" : "RIAD_CD",
+    "role" : "O",
+    "order" : "7",
+    "subdomain_id" : "STRNG_ASCII_250",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "false",
+    "description" : "The RIAD code, is a string that uniquely identifies the Party according to the identifier assigned by the Register of Institutions and Affiliates Database (RIAD).",
     "is_implemented" : "true"
   } ]
 }

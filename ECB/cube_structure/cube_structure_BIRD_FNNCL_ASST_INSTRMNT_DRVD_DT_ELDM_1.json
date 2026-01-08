@@ -231,5 +231,21 @@
     "is_mandatory" : "false",
     "description" : "Encumbered asset indicator",
     "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_FNNCL_ASST_INSTRMNT_DRVD_DT_ELDM_1__SRC_ENCMBRNC",
+    "cube_structure_id" : "BIRD_FNNCL_ASST_INSTRMNT_DRVD_DT_ELDM_1",
+    "cube_variable_code" : "SRC_ENCMBRNC",
+    "variable_id" : "SRC_ENCMBRNC",
+    "role" : "O",
+    "order" : "14",
+    "subdomain_id" : "SRC_ENCMBRNC_INPT",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "true",
+    "description" : "Type of transaction in which the exposure is encumbered in accordance with Implementing Regulation (EU) No 680/2014. An asset will be treated as encumbered if it has been pledged or if it is subject to any form of arrangement to secure, collateralise or credit enhance any instrument from which it cannot be freely withdrawn.",
+    "is_implemented" : "true"
   } ]
 }

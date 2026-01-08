@@ -103,5 +103,21 @@
     "is_mandatory" : "true",
     "description" : "A discriminator to distinguish between different types of physical collateral.",
     "is_implemented" : "true"
+  }, {
+    "cube_structure_item_id" : "BIRD_PHYSCL_CLLTRL_ELDM_1__RGSTRD_PHYSCL_CLLTRL_INDCTR",
+    "cube_structure_id" : "BIRD_PHYSCL_CLLTRL_ELDM_1",
+    "cube_variable_code" : "RGSTRD_PHYSCL_CLLTRL_INDCTR",
+    "variable_id" : "RGSTRD_PHYSCL_CLLTRL_INDCTR",
+    "role" : "O",
+    "order" : "6",
+    "subdomain_id" : "RGSTRD_PHYSCL_CLLTRL_INDCTR",
+    "variable_set_id" : null,
+    "member_id" : null,
+    "dimension_type" : null,
+    "attribute_associated_variable" : null,
+    "is_flow" : "false",
+    "is_mandatory" : "true",
+    "description" : "Registered physical collateral indicator",
+    "is_implemented" : "true"
   } ]
 }

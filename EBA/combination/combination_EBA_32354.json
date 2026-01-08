@@ -110,6 +110,12 @@
     "member_id" : null
   }, {
     "combination_id" : "EBA_32354",
+    "variable_id" : "EBA_RES",
+    "subdomain_id" : null,
+    "variable_set_id" : null,
+    "member_id" : "EBA_TI_EBA_x0"
+  }, {
+    "combination_id" : "EBA_32354",
     "variable_id" : "EBA_Reported_Period",
     "subdomain_id" : "EBA_11035014428738272585",
     "variable_set_id" : null,
@@ -132,5 +138,11 @@
     "subdomain_id" : "EBA_Decimal",
     "variable_set_id" : null,
     "member_id" : null
+  }, {
+    "combination_id" : "EBA_32354",
+    "variable_id" : "ECB6_TLP",
+    "subdomain_id" : null,
+    "variable_set_id" : null,
+    "member_id" : "EBA_MC_EBA_x0"
   } ]
 }
