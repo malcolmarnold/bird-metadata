@@ -1,0 +1,37 @@
+{
+  "variable_mapping_id" : "DPM_CPS",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_CPS",
+  "name" : "Mapping of Counterparty sector",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_CPS",
+    "variable_id" : "EBA_CPS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS",
+    "variable_id" : "INSTTTNL_SCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS",
+    "variable_id" : "MLTLTRL_DVLPMNT_BNK_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS",
+    "variable_id" : "MN_DBTR_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS",
+    "variable_id" : "PRTY_RL_TYP",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

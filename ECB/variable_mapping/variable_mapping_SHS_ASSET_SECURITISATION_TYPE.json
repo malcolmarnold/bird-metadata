@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_ASSET_SECURITISATION_TYPE",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_ASSET_SECURITISATION_TYPE",
+  "name" : "Mapping of Asset securitisation type for the template SHS",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_ASSET_SECURITISATION_TYPE",
+    "variable_id" : "ECB2_ASSET_SECURITISATION_TYPE",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_ASSET_SECURITISATION_TYPE",
+    "variable_id" : "TYP_ASST_SCRTSTN",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_si299",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_si299",
+  "name" : "DPM_si299",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_si299",
+    "variable_id" : "EBA_si299",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_si299",
+    "variable_id" : "HLDNG_CMPNY_LEI",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

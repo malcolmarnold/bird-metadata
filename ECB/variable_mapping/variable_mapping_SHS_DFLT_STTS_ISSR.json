@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_DFLT_STTS_ISSR",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_DFLT_STTS_ISSR",
+  "name" : "Mapping of Default status of the issuer for the template SHS",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_DFLT_STTS_ISSR",
+    "variable_id" : "DFLT_STTS_ISSR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_DFLT_STTS_ISSR",
+    "variable_id" : "ECB2_DFLT_STTS_ISSR",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

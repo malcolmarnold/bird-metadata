@@ -1,0 +1,25 @@
+{
+  "variable_mapping_id" : "DPM_CTL_MCG",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_CTL_MCG",
+  "name" : "Mapping of Collateralisation level, Main category of collateral or guarantee received",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_CTL_MCG",
+    "variable_id" : "EBA_CTL",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CTL_MCG",
+    "variable_id" : "EBA_MCG",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CTL_MCG",
+    "variable_id" : "TYP_CLLTRL_GRNT_RCVD",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

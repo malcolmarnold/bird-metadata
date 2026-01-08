@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_mi7",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_mi7",
+  "name" : "DPM_mi7",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_mi7",
+    "variable_id" : "ACCMLTD_IMPRMNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_mi7",
+    "variable_id" : "EBA_mi7",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

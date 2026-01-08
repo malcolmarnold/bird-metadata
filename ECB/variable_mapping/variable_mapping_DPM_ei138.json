@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_ei138",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_ei138",
+  "name" : "Mapping of Group structure",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_ei138",
+    "variable_id" : "EBA_ei138",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_ei138",
+    "variable_id" : "GRP_STRCTR_RLTNSHP",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

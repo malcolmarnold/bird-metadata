@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_PD",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_PD",
+  "name" : "SHS_PD",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_PD",
+    "variable_id" : "ECB2_PD",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_PD",
+    "variable_id" : "PD",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

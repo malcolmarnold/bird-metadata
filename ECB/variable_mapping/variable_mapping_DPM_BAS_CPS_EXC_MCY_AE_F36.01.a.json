@@ -1,0 +1,79 @@
+{
+  "variable_mapping_id" : "DPM_BAS_CPS_EXC_MCY_AE_F36.01.a",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_BAS_CPS_EXC_MCY_AE_F36.01.a",
+  "name" : "Mapping of Base, Counterparty sector, Exposure class, Main category for the template AEF36.01.a",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_BAS_CPS_EXC_MCY_AE_F36.01.a",
+    "variable_id" : "AE_ITM_TYP_INSTRMNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CPS_EXC_MCY_AE_F36.01.a",
+    "variable_id" : "EBA_BAS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CPS_EXC_MCY_AE_F36.01.a",
+    "variable_id" : "EBA_CPS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CPS_EXC_MCY_AE_F36.01.a",
+    "variable_id" : "EBA_EXC",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CPS_EXC_MCY_AE_F36.01.a",
+    "variable_id" : "EBA_MCY",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CPS_EXC_MCY_AE_F36.01.a",
+    "variable_id" : "INSTTTNL_SCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CPS_EXC_MCY_AE_F36.01.a",
+    "variable_id" : "MLTLTRL_DVLPMNT_BNK_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CPS_EXC_MCY_AE_F36.01.a",
+    "variable_id" : "MN_DBTR_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CPS_EXC_MCY_AE_F36.01.a",
+    "variable_id" : "NGTBL_SCRTY_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CPS_EXC_MCY_AE_F36.01.a",
+    "variable_id" : "PRTY_RL_TYP",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CPS_EXC_MCY_AE_F36.01.a",
+    "variable_id" : "RPYMNT_RGHTS",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CPS_EXC_MCY_AE_F36.01.a",
+    "variable_id" : "TYP_INSTRMNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

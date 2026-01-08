@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_PIR",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_PIR",
+  "name" : "Mapping of Date / period of initial recognition",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_PIR",
+    "variable_id" : "EBA_PIR",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_PIR",
+    "variable_id" : "INTL_RCGNTN_DT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

@@ -1,0 +1,67 @@
+{
+  "variable_mapping_id" : "DPM_MCS_MCY_SST_AE_F32.03.a",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_MCS_MCY_SST_AE_F32.03.a",
+  "name" : "Mapping of Main category, Main category of the source of encumbrance, Securitisation structure for the template AEF32.03.a",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_MCS_MCY_SST_AE_F32.03.a",
+    "variable_id" : "AE_ITM_TYP_INSTRMNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCS_MCY_SST_AE_F32.03.a",
+    "variable_id" : "EBA_MCS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCS_MCY_SST_AE_F32.03.a",
+    "variable_id" : "EBA_MCY",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCS_MCY_SST_AE_F32.03.a",
+    "variable_id" : "EBA_SST",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCS_MCY_SST_AE_F32.03.a",
+    "variable_id" : "NGTBL_SCRTY_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCS_MCY_SST_AE_F32.03.a",
+    "variable_id" : "NGTBL_SCRTY_INDCTR_SRC_ENCMBRNC",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCS_MCY_SST_AE_F32.03.a",
+    "variable_id" : "SCRTY_RNK_LVL_SRC_ENCMBRNC",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCS_MCY_SST_AE_F32.03.a",
+    "variable_id" : "SRC_ENCMBRNC",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCS_MCY_SST_AE_F32.03.a",
+    "variable_id" : "TYP_INSTRMNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCS_MCY_SST_AE_F32.03.a",
+    "variable_id" : "TYP_INSTRMNT_RL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

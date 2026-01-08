@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_TPD",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_TPD",
+  "name" : "Mapping of Time past due",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_TPD",
+    "variable_id" : "EBA_TPD",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_TPD",
+    "variable_id" : "TM_PST_DU",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

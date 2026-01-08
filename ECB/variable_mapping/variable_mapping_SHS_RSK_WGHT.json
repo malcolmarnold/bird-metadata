@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_RSK_WGHT",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_RSK_WGHT",
+  "name" : "SHS_RSK_WGHT",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_RSK_WGHT",
+    "variable_id" : "ECB2_RSK_WGHT",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_RSK_WGHT",
+    "variable_id" : "RSK_WGHT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

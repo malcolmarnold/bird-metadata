@@ -1,0 +1,25 @@
+{
+  "variable_mapping_id" : "DPM_REF_RES_AE_F35.00.a",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_REF_RES_AE_F35.00.a",
+  "name" : "Mapping of Reference date or period, Residual maturity for the template AEF35.00.a",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_REF_RES_AE_F35.00.a",
+    "variable_id" : "EBA_REF",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_REF_RES_AE_F35.00.a",
+    "variable_id" : "EBA_RES",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_REF_RES_AE_F35.00.a",
+    "variable_id" : "TM_INTRVL_RFRNC_DT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

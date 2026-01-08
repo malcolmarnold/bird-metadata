@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_GROUP_ID",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_GROUP_ID",
+  "name" : "SHS_GROUP_ID",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_GROUP_ID",
+    "variable_id" : "ECB2_GROUP_ID",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_GROUP_ID",
+    "variable_id" : "RPRTNG_AGNT_GRP_ID",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

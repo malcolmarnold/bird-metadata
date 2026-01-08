@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_MONTH_AV_PRICE_2",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_MONTH_AV_PRICE_2",
+  "name" : "SHS_MONTH_AV_PRICE_2",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_MONTH_AV_PRICE_2",
+    "variable_id" : "ECB2_MONTH_AV_PRICE_2",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_MONTH_AV_PRICE_2",
+    "variable_id" : "MNTHLY_AVRG_PRC_2",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

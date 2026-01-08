@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_IMPRMNT_ASSSSMNT_MTHD",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_IMPRMNT_ASSSSMNT_MTHD",
+  "name" : "Mapping of Impairment assessment method for the template SHS",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_IMPRMNT_ASSSSMNT_MTHD",
+    "variable_id" : "ECB2_IMPRMNT_ASSSSMNT_MTHD",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_IMPRMNT_ASSSSMNT_MTHD",
+    "variable_id" : "IMPRMNT_ASSSSMNT_MTHD",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

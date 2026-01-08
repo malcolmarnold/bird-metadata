@@ -1,0 +1,31 @@
+{
+  "variable_mapping_id" : "DPM_MCB",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_MCB",
+  "name" : "Mapping of Instrument",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_MCB",
+    "variable_id" : "EBA_MCB",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCB",
+    "variable_id" : "PLNNNG_PRMSSN_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCB",
+    "variable_id" : "TYP_CLLTRL_GRNT_RCVD",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCB",
+    "variable_id" : "UNDR_CNSTRCTN_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

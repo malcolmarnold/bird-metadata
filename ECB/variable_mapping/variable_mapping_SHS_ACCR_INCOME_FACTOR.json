@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_ACCR_INCOME_FACTOR",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_ACCR_INCOME_FACTOR",
+  "name" : "SHS_ACCR_INCOME_FACTOR",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_ACCR_INCOME_FACTOR",
+    "variable_id" : "ACCRD_INCM_FCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_ACCR_INCOME_FACTOR",
+    "variable_id" : "ECB2_ACCR_INCOME_FACTOR",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

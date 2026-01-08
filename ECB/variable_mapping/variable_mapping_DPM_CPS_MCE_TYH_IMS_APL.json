@@ -1,0 +1,133 @@
+{
+  "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_CPS_MCE_TYH_IMS_APL",
+  "name" : "Mapping of Main category that generates income or expenses, Accounting portfolio, Counterparty sector, Type of hedge, Impairment status",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "ACCNTNG_CLSSFCTN",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "ACCNTNG_FRMWRK",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "ACCNTNG_PRTFL_VLTN_RL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "EBA_APL",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "EBA_CPS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "EBA_IMS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "EBA_MCE",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "EBA_TYH",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "HLD_MTRTY_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "HLD_SL_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "HLD_TRDNG_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "IMPRMNT_STTS",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "INSTTTNL_SCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "ITM_GNRTS_ACCNTNG_ITM",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "MLTLTRL_DVLPMNT_BNK_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "MN_DBTR_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "NGTBL_SCRTY_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "PRTY_RL_TYP",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "SBJCT_IMPRMNT_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "TYP_HDG",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_MCE_TYH_IMS_APL",
+    "variable_id" : "TYP_INSTRMNT_GNRTS_ACCNTNG_ITM",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

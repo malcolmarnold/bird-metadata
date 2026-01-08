@@ -1,0 +1,37 @@
+{
+  "variable_mapping_id" : "DPM_MCB_MCY_2.9",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_MCB_MCY_2.9",
+  "name" : "Mapping of Main category, Instrument for the template 2.9",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_MCB_MCY_2.9",
+    "variable_id" : "CMMRCL_RL_ESTT_LN_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCB_MCY_2.9",
+    "variable_id" : "EBA_MCB",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCB_MCY_2.9",
+    "variable_id" : "EBA_MCY",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCB_MCY_2.9",
+    "variable_id" : "NGTBL_SCRTY_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCB_MCY_2.9",
+    "variable_id" : "TYP_INSTRMNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

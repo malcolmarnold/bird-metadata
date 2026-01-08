@@ -1,0 +1,49 @@
+{
+  "variable_mapping_id" : "DPM_CPE_MCS_AE_F32.04.b",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_CPE_MCS_AE_F32.04.b",
+  "name" : "Mapping of Counterparty sector of the source of encumbrance, Main category of the source of encumbrance for the template AEF32.04.b",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_CPE_MCS_AE_F32.04.b",
+    "variable_id" : "EBA_CPE",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPE_MCS_AE_F32.04.b",
+    "variable_id" : "EBA_MCS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPE_MCS_AE_F32.04.b",
+    "variable_id" : "INSTTTNL_SCTR_SRC_ENCMBRNC",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPE_MCS_AE_F32.04.b",
+    "variable_id" : "MN_DBTR_INDCTR_SRC_ENCMBRNC",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPE_MCS_AE_F32.04.b",
+    "variable_id" : "NGTBL_SCRTY_INDCTR_SRC_ENCMBRNC",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPE_MCS_AE_F32.04.b",
+    "variable_id" : "SRC_ENCMBRNC",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPE_MCS_AE_F32.04.b",
+    "variable_id" : "TYP_ACCNTNG_ITM_SRC_ENCMBRNC",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

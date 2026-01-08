@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_MAT_DATE",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_MAT_DATE",
+  "name" : "SHS_MAT_DATE",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_MAT_DATE",
+    "variable_id" : "DT_MTRTY",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_MAT_DATE",
+    "variable_id" : "ECB2_MAT_DATE",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

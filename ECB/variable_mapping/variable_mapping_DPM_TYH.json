@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_TYH",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_TYH",
+  "name" : "Mapping of Type of hedge",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_TYH",
+    "variable_id" : "EBA_TYH",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_TYH",
+    "variable_id" : "TYP_HDG",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

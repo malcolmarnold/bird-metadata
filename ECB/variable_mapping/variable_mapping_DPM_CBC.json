@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_CBC",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_CBC",
+  "name" : "DPM_CBC",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_CBC",
+    "variable_id" : "CVRD_BND_PRGRM_ID",
+    "is_source" : "false",
+    "valid_from" : "2019-05-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CBC",
+    "variable_id" : "EBA_CBC",
+    "is_source" : "true",
+    "valid_from" : "2019-05-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

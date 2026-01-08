@@ -1,0 +1,37 @@
+{
+  "variable_mapping_id" : "SHS_SENIORITY_TYPE",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_SENIORITY_TYPE",
+  "name" : "Mapping of Instrument seniority type for the template SHS",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_SENIORITY_TYPE",
+    "variable_id" : "ECB2_SENIORITY_TYPE",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_SENIORITY_TYPE",
+    "variable_id" : "SCRTY_GRNT_LVL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_SENIORITY_TYPE",
+    "variable_id" : "SCRTY_LVL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_SENIORITY_TYPE",
+    "variable_id" : "SCRTY_RNK_LVL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_SENIORITY_TYPE",
+    "variable_id" : "SNRTY_TYP",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

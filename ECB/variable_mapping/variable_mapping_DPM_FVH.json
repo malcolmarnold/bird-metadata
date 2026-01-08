@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_FVH",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_FVH",
+  "name" : "Mapping of Fair value hierarchy",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_FVH",
+    "variable_id" : "EBA_FVH",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_FVH",
+    "variable_id" : "FV_HRRCHY",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

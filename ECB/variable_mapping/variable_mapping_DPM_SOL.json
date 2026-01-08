@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_SOL",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_SOL",
+  "name" : "Mapping of Subject to operating lease (reporting entity lessor)",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_SOL",
+    "variable_id" : "EBA_SOL",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_SOL",
+    "variable_id" : "SBJCT_OPRTNG_LS_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

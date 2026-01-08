@@ -1,0 +1,91 @@
+{
+  "variable_mapping_id" : "DPM_MCE_APL_PLD",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_MCE_APL_PLD",
+  "name" : "Mapping of Main category that generates income or expenses, Accounting portfolio, Designation (Fair value option)",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_MCE_APL_PLD",
+    "variable_id" : "ACCNTNG_CLSSFCTN",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCE_APL_PLD",
+    "variable_id" : "ACCNTNG_FRMWRK",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCE_APL_PLD",
+    "variable_id" : "ACCNTNG_PRTFL_VLTN_RL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCE_APL_PLD",
+    "variable_id" : "EBA_APL",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCE_APL_PLD",
+    "variable_id" : "EBA_MCE",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCE_APL_PLD",
+    "variable_id" : "EBA_PLD",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCE_APL_PLD",
+    "variable_id" : "FVO_DSGNTN",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCE_APL_PLD",
+    "variable_id" : "HLD_MTRTY_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCE_APL_PLD",
+    "variable_id" : "HLD_SL_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCE_APL_PLD",
+    "variable_id" : "HLD_TRDNG_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCE_APL_PLD",
+    "variable_id" : "ITM_GNRTS_ACCNTNG_ITM",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCE_APL_PLD",
+    "variable_id" : "NGTBL_SCRTY_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCE_APL_PLD",
+    "variable_id" : "SBJCT_IMPRMNT_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCE_APL_PLD",
+    "variable_id" : "TYP_INSTRMNT_GNRTS_ACCNTNG_ITM",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

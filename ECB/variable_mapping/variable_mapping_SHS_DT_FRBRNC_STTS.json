@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_DT_FRBRNC_STTS",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_DT_FRBRNC_STTS",
+  "name" : "SHS_DT_FRBRNC_STTS",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_DT_FRBRNC_STTS",
+    "variable_id" : "DT_FRBRNC_STTS",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_DT_FRBRNC_STTS",
+    "variable_id" : "ECB2_DT_FRBRNC_STTS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

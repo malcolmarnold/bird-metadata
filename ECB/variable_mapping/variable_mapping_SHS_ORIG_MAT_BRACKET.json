@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_ORIG_MAT_BRACKET",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_ORIG_MAT_BRACKET",
+  "name" : "Mapping of Original maturity bracket (category) for the template SHS",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_ORIG_MAT_BRACKET",
+    "variable_id" : "ECB2_ORIG_MAT_BRACKET",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_ORIG_MAT_BRACKET",
+    "variable_id" : "ORGNL_MTRTY_INTRVL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

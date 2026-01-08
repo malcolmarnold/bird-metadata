@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_ISSUE_PRICE",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_ISSUE_PRICE",
+  "name" : "SHS_ISSUE_PRICE",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_ISSUE_PRICE",
+    "variable_id" : "ECB2_ISSUE_PRICE",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_ISSUE_PRICE",
+    "variable_id" : "PRC_ISS",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

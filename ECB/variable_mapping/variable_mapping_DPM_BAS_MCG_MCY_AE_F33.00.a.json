@@ -1,0 +1,43 @@
+{
+  "variable_mapping_id" : "DPM_BAS_MCG_MCY_AE_F33.00.a",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_BAS_MCG_MCY_AE_F33.00.a",
+  "name" : "Mapping of Base, Main category, Main category of collateral or guarantee received for the template AEF33.00.a",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_BAS_MCG_MCY_AE_F33.00.a",
+    "variable_id" : "AE_ITM_TYP_INSTRMNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCG_MCY_AE_F33.00.a",
+    "variable_id" : "CLLTRL_INSTRMNT_RS_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCG_MCY_AE_F33.00.a",
+    "variable_id" : "CLLTRL_RS_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCG_MCY_AE_F33.00.a",
+    "variable_id" : "EBA_BAS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCG_MCY_AE_F33.00.a",
+    "variable_id" : "EBA_MCG",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCG_MCY_AE_F33.00.a",
+    "variable_id" : "EBA_MCY",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

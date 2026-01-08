@@ -1,0 +1,79 @@
+{
+  "variable_mapping_id" : "DPM_BAS_MCY_APL_RPR",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_BAS_MCY_APL_RPR",
+  "name" : "Mapping of Main category, Accounting portfolio, Base, Related parties/Relationships",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_BAS_MCY_APL_RPR",
+    "variable_id" : "ACCNTNG_CLSSFCTN",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_APL_RPR",
+    "variable_id" : "ACCNTNG_FRMWRK",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_APL_RPR",
+    "variable_id" : "ACCNTNG_PRTFL_VLTN_RL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_APL_RPR",
+    "variable_id" : "EBA_APL",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_APL_RPR",
+    "variable_id" : "EBA_BAS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_APL_RPR",
+    "variable_id" : "EBA_MCY",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_APL_RPR",
+    "variable_id" : "EBA_RPR",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_APL_RPR",
+    "variable_id" : "MSRMNT_MTHD",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_APL_RPR",
+    "variable_id" : "NGTBL_SCRTY_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_APL_RPR",
+    "variable_id" : "RLTD_PRTS_RLTNSHPS",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_APL_RPR",
+    "variable_id" : "TYP_ACCNTNG_ITM",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_APL_RPR",
+    "variable_id" : "TYP_INSTRMNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

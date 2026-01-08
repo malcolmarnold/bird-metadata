@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_PRDNTL_PRTFL",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_PRDNTL_PRTFL",
+  "name" : "Mapping of Prudential portfolio for the template SHS",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_PRDNTL_PRTFL",
+    "variable_id" : "ECB2_PRDNTL_PRTFL",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_PRDNTL_PRTFL",
+    "variable_id" : "PRDNTL_PRTFL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

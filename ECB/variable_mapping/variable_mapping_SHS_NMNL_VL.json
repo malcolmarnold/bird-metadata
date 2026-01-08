@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_NMNL_VL",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_NMNL_VL",
+  "name" : "SHS_NMNL_VL",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_NMNL_VL",
+    "variable_id" : "ECB2_NMNL_VL",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_NMNL_VL",
+    "variable_id" : "NMNL_VL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

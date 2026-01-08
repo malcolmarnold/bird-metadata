@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_CMLTV_RCVRS_SNC_DFLT",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_CMLTV_RCVRS_SNC_DFLT",
+  "name" : "SHS_CMLTV_RCVRS_SNC_DFLT",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_CMLTV_RCVRS_SNC_DFLT",
+    "variable_id" : "CMLTV_RCVRS_SNC_DFLT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_CMLTV_RCVRS_SNC_DFLT",
+    "variable_id" : "ECB2_CMLTV_RCVRS_SNC_DFLT",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

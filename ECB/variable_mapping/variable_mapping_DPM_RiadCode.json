@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_RiadCode",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_RiadCode",
+  "name" : "DPM_RiadCode",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_RiadCode",
+    "variable_id" : "EBA_Riad_Code",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_RiadCode",
+    "variable_id" : "ENTTY_RIAD_CD_RPRTNG_AGNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

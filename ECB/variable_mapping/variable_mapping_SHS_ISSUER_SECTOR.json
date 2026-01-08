@@ -1,0 +1,25 @@
+{
+  "variable_mapping_id" : "SHS_ISSUER_SECTOR",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_ISSUER_SECTOR",
+  "name" : "Mapping of Issuer ESA 2010 sector for the template SHS",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_ISSUER_SECTOR",
+    "variable_id" : "ECB2_ISSUER_SECTOR",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_ISSUER_SECTOR",
+    "variable_id" : "INSTTTNL_SCTR_CNTRL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_ISSUER_SECTOR",
+    "variable_id" : "INSTTTNL_SCTR_ISSR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

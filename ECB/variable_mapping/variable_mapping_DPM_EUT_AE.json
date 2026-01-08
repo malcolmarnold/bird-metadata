@@ -1,0 +1,25 @@
+{
+  "variable_mapping_id" : "DPM_EUT_AE",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_EUT_AE",
+  "name" : "Mapping of Time of encumbrance for the template AE",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_EUT_AE",
+    "variable_id" : "ASST_ENCMBRNC_RSDL_MTRTY_BND",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_EUT_AE",
+    "variable_id" : "EBA_EUT",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_EUT_AE",
+    "variable_id" : "RSDL_MTRTY_LBLTY_INTRVL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

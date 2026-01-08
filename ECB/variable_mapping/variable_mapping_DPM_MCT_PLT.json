@@ -1,0 +1,79 @@
+{
+  "variable_mapping_id" : "DPM_MCT_PLT",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_MCT_PLT",
+  "name" : "Mapping of Main category of the transferred financial asset to which the liability is associated to, Accounting portfolio of the transferred financial asset to which the liability is associated to",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_MCT_PLT",
+    "variable_id" : "ACCNTNG_FRMWRK",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCT_PLT",
+    "variable_id" : "ACCNTNG_PRTFL_LNKD_ASSTS",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCT_PLT",
+    "variable_id" : "ACCNTNG_PRTFL_VLTN_RL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCT_PLT",
+    "variable_id" : "EBA_MCT",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCT_PLT",
+    "variable_id" : "EBA_PLT",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCT_PLT",
+    "variable_id" : "HLD_MTRTY_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCT_PLT",
+    "variable_id" : "HLD_SL_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCT_PLT",
+    "variable_id" : "HLD_TRDNG_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCT_PLT",
+    "variable_id" : "NGTBL_SCRTY_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCT_PLT",
+    "variable_id" : "SBJCT_IMPRMNT_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCT_PLT",
+    "variable_id" : "TYP_ACCNTNG_ITM_LNKD_ASSTS",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCT_PLT",
+    "variable_id" : "TYP_INSTRMNT_LNKD_ASSTS",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

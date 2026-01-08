@@ -1,0 +1,25 @@
+{
+  "variable_mapping_id" : "DPM_PFS_F_26.00.b",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_PFS_F_26.00.b",
+  "name" : "Mapping of Performing status for the template F26.00.b",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_PFS_F_26.00.b",
+    "variable_id" : "EBA_PFS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_PFS_F_26.00.b",
+    "variable_id" : "PRFRMNG_STTS",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_PFS_F_26.00.b",
+    "variable_id" : "PRFRMNG_STTS_RSN",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

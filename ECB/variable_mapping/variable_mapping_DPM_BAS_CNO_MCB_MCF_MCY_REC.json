@@ -1,0 +1,73 @@
+{
+  "variable_mapping_id" : "DPM_BAS_CNO_MCB_MCF_MCY_REC",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_BAS_CNO_MCB_MCF_MCY_REC",
+  "name" : "Mapping of Base, Instrument, Main category, Controlling and non-controlling owners, To be reclassified to profit or loss, Hedged or hedging instrument",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_BAS_CNO_MCB_MCF_MCY_REC",
+    "variable_id" : "EBA_BAS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CNO_MCB_MCF_MCY_REC",
+    "variable_id" : "EBA_CNO",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CNO_MCB_MCF_MCY_REC",
+    "variable_id" : "EBA_MCB",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CNO_MCB_MCF_MCY_REC",
+    "variable_id" : "EBA_MCF",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CNO_MCB_MCF_MCY_REC",
+    "variable_id" : "EBA_MCY",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CNO_MCB_MCF_MCY_REC",
+    "variable_id" : "EBA_REC",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CNO_MCB_MCF_MCY_REC",
+    "variable_id" : "HDG_INSTRMNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CNO_MCB_MCF_MCY_REC",
+    "variable_id" : "HLD_SL_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CNO_MCB_MCF_MCY_REC",
+    "variable_id" : "IS_OWNR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CNO_MCB_MCF_MCY_REC",
+    "variable_id" : "RCLSSFD_PRFT_LSS_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_CNO_MCB_MCF_MCY_REC",
+    "variable_id" : "TYP_ACCNTNG_ITM",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

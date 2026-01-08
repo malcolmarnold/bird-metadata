@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_POOLFACTOR",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_POOLFACTOR",
+  "name" : "SHS_POOLFACTOR",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_POOLFACTOR",
+    "variable_id" : "ECB2_POOLFACTOR",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_POOLFACTOR",
+    "variable_id" : "PL_FCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

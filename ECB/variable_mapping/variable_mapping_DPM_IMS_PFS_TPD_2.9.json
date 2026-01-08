@@ -1,0 +1,49 @@
+{
+  "variable_mapping_id" : "DPM_IMS_PFS_TPD_2.9",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_IMS_PFS_TPD_2.9",
+  "name" : "Mapping of Impairment status, Performing status, Time past due for the template 2.9",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_IMS_PFS_TPD_2.9",
+    "variable_id" : "ACCNTNG_FRMWRK",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_IMS_PFS_TPD_2.9",
+    "variable_id" : "EBA_IMS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_IMS_PFS_TPD_2.9",
+    "variable_id" : "EBA_PFS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_IMS_PFS_TPD_2.9",
+    "variable_id" : "EBA_TPD",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_IMS_PFS_TPD_2.9",
+    "variable_id" : "IMPRMNT_STTS",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_IMS_PFS_TPD_2.9",
+    "variable_id" : "PRFRMNG_STTS",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_IMS_PFS_TPD_2.9",
+    "variable_id" : "TM_PST_DU",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

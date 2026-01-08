@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_REP_NOM_CURR",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_REP_NOM_CURR",
+  "name" : "Mapping of Reported Nominal currency for the template SHS",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_REP_NOM_CURR",
+    "variable_id" : "CRRNCY_TRNSCTN_RPRTD",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_REP_NOM_CURR",
+    "variable_id" : "ECB2_REP_NOM_CURR",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

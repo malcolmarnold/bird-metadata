@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_ACCR_INTEREST",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_ACCR_INTEREST",
+  "name" : "SHS_ACCR_INTEREST",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_ACCR_INTEREST",
+    "variable_id" : "ACCRD_INTRST",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_ACCR_INTEREST",
+    "variable_id" : "ECB2_ACCR_INTEREST",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

@@ -1,0 +1,85 @@
+{
+  "variable_mapping_id" : "DPM_BAS_ALO_IMS_APL",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_BAS_ALO_IMS_APL",
+  "name" : "Mapping of Base, Accounting portfolio, Impairment status, Type of allowance",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_BAS_ALO_IMS_APL",
+    "variable_id" : "ACCNTNG_CLSSFCTN",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_ALO_IMS_APL",
+    "variable_id" : "ACCNTNG_FRMWRK",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_ALO_IMS_APL",
+    "variable_id" : "ACCNTNG_PRTFL_VLTN_RL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_ALO_IMS_APL",
+    "variable_id" : "EBA_ALO",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_ALO_IMS_APL",
+    "variable_id" : "EBA_APL",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_ALO_IMS_APL",
+    "variable_id" : "EBA_BAS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_ALO_IMS_APL",
+    "variable_id" : "EBA_IMS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_ALO_IMS_APL",
+    "variable_id" : "HLD_MTRTY_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_ALO_IMS_APL",
+    "variable_id" : "HLD_SL_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_ALO_IMS_APL",
+    "variable_id" : "HLD_TRDNG_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_ALO_IMS_APL",
+    "variable_id" : "IMPRMNT_STTS",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_ALO_IMS_APL",
+    "variable_id" : "SBJCT_IMPRMNT_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_ALO_IMS_APL",
+    "variable_id" : "TYP_ACCNTNG_ITM",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

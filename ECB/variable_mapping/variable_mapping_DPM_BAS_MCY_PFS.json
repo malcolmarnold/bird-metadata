@@ -1,0 +1,49 @@
+{
+  "variable_mapping_id" : "DPM_BAS_MCY_PFS",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_BAS_MCY_PFS",
+  "name" : "Mapping of Base, Main category, Performing status",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_BAS_MCY_PFS",
+    "variable_id" : "EBA_BAS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_PFS",
+    "variable_id" : "EBA_MCY",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_PFS",
+    "variable_id" : "EBA_PFS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_PFS",
+    "variable_id" : "NGTBL_SCRTY_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_PFS",
+    "variable_id" : "PRFRMNG_STTS",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_PFS",
+    "variable_id" : "TYP_ACCNTNG_ITM",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_MCY_PFS",
+    "variable_id" : "TYP_INSTRMNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

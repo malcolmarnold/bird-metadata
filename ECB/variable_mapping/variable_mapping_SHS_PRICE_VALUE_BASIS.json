@@ -1,0 +1,25 @@
+{
+  "variable_mapping_id" : "SHS_PRICE_VALUE_BASIS",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_PRICE_VALUE_BASIS",
+  "name" : "Mapping of Price value basis for the template SHS",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_PRICE_VALUE_BASIS",
+    "variable_id" : "CRRNCY_UNT_MSR_PRC_VL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_PRICE_VALUE_BASIS",
+    "variable_id" : "ECB2_PRICE_VALUE_BASIS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_PRICE_VALUE_BASIS",
+    "variable_id" : "UNT_MSR_PRC_VL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

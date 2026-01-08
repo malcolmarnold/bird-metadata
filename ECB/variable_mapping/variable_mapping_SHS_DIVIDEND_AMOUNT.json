@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_DIVIDEND_AMOUNT",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_DIVIDEND_AMOUNT",
+  "name" : "SHS_DIVIDEND_AMOUNT",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_DIVIDEND_AMOUNT",
+    "variable_id" : "DVDND_AMNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_DIVIDEND_AMOUNT",
+    "variable_id" : "ECB2_DIVIDEND_AMOUNT",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

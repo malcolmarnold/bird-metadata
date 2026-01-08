@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_ISSUER_MFI_CODE",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_ISSUER_MFI_CODE",
+  "name" : "SHS_ISSUER_MFI_CODE",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_ISSUER_MFI_CODE",
+    "variable_id" : "ECB2_ISSUER_MFI_CODE",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_ISSUER_MFI_CODE",
+    "variable_id" : "MFI_CD_ISSR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

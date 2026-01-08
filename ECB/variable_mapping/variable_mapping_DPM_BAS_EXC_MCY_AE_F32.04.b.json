@@ -1,0 +1,67 @@
+{
+  "variable_mapping_id" : "DPM_BAS_EXC_MCY_AE_F32.04.b",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_BAS_EXC_MCY_AE_F32.04.b",
+  "name" : "Mapping of Base, Exposure class, Main category for the template AEF32.04.b",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_BAS_EXC_MCY_AE_F32.04.b",
+    "variable_id" : "AE_ITM_TYP_INSTRMNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_EXC_MCY_AE_F32.04.b",
+    "variable_id" : "CLLTRL_INSTRMNT_RS_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_EXC_MCY_AE_F32.04.b",
+    "variable_id" : "CLLTRL_RS_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_EXC_MCY_AE_F32.04.b",
+    "variable_id" : "EBA_BAS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_EXC_MCY_AE_F32.04.b",
+    "variable_id" : "EBA_EXC",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_EXC_MCY_AE_F32.04.b",
+    "variable_id" : "EBA_MCY",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_EXC_MCY_AE_F32.04.b",
+    "variable_id" : "NGTBL_SCRTY_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_EXC_MCY_AE_F32.04.b",
+    "variable_id" : "TYP_ABSTRCT_INSTRMNT_RL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_EXC_MCY_AE_F32.04.b",
+    "variable_id" : "TYP_INSTRMNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_BAS_EXC_MCY_AE_F32.04.b",
+    "variable_id" : "TYP_INSTRMNT_RL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

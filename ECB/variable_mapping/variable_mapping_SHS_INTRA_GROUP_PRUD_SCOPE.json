@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_INTRA_GROUP_PRUD_SCOPE",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_INTRA_GROUP_PRUD_SCOPE",
+  "name" : "Mapping of Issuer is part of the Group (prudential scope) for the template SHS",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_INTRA_GROUP_PRUD_SCOPE",
+    "variable_id" : "ECB2_INTRA_GROUP_PRUD_SCOPE",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_INTRA_GROUP_PRUD_SCOPE",
+    "variable_id" : "PRDNTL_CNS_SCP_ISSR_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

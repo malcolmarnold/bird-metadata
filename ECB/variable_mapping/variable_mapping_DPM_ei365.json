@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_ei365",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_ei365",
+  "name" : "Mapping of Accounting consolidation code (CRR Group)",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_ei365",
+    "variable_id" : "EBA_ei365",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_ei365",
+    "variable_id" : "TYP_PRDNTL_CNSLDTN",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

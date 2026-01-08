@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_TRI_F_04.03.1",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_TRI_F_04.03.1",
+  "name" : "Mapping of Type of risk for the template F04.03.1",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_TRI_F_04.03.1",
+    "variable_id" : "EBA_TRI",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_TRI_F_04.03.1",
+    "variable_id" : "LW_CRDT_RSK_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

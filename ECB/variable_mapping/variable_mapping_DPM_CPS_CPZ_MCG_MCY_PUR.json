@@ -1,0 +1,97 @@
+{
+  "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+  "name" : "Mapping of Main category, Counterparty sector, Size of the counterparty, Main category of collateral or guarantee received, Purpose",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+    "variable_id" : "EBA_CPS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+    "variable_id" : "EBA_CPZ",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+    "variable_id" : "EBA_MCG",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+    "variable_id" : "EBA_MCY",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+    "variable_id" : "EBA_PUR",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+    "variable_id" : "ENTRPRS_SZ",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+    "variable_id" : "INSTTTNL_SCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+    "variable_id" : "MLTLTRL_DVLPMNT_BNK_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+    "variable_id" : "MN_DBTR_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+    "variable_id" : "NGTBL_SCRTY_INDCTR",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+    "variable_id" : "PRPS",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+    "variable_id" : "PRTY_RL_TYP",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+    "variable_id" : "TYP_CLLTRL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+    "variable_id" : "TYP_CLLTRL_GRNT_RCVD",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_CPS_CPZ_MCG_MCY_PUR",
+    "variable_id" : "TYP_INSTRMNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

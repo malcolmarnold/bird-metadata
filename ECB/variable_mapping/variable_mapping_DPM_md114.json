@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_md114",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_md114",
+  "name" : "DPM_md114",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_md114",
+    "variable_id" : "EBA_md114",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_md114",
+    "variable_id" : "EXCRS_EXPRTN_EQTY_OTHR_CPTL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

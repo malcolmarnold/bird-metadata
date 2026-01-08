@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "SHS_EXPSR_CLSS",
+  "maintenance_agency_id" : "ECB",
+  "code" : "SHS_EXPSR_CLSS",
+  "name" : "Mapping of Exposure class as defined in accordance with Regulation (EU) No 575/2013 for the template SHS",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "SHS_EXPSR_CLSS",
+    "variable_id" : "ECB2_EXPSR_CLSS",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "SHS_EXPSR_CLSS",
+    "variable_id" : "EXPSR_CLSS",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

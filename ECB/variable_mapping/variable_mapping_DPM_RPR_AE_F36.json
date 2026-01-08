@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_RPR_AE_F36",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_RPR_AE_F36",
+  "name" : "Mapping of Related parties/Relationships for the template AEF36",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_RPR_AE_F36",
+    "variable_id" : "EBA_RPR",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_RPR_AE_F36",
+    "variable_id" : "RLTD_PRTS_RLTNSHPS_CLLTRL",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

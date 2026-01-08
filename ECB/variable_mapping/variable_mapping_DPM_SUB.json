@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_SUB",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_SUB",
+  "name" : "Mapping of Subordinated",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_SUB",
+    "variable_id" : "EBA_SUB",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_SUB",
+    "variable_id" : "SBRDNTD_DBT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

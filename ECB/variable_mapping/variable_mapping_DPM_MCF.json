@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_MCF",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_MCF",
+  "name" : "Mapping of Hedged or hedging instrument",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_MCF",
+    "variable_id" : "EBA_MCF",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_MCF",
+    "variable_id" : "HDG_INSTRMNT",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}

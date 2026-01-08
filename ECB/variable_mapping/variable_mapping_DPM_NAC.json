@@ -1,0 +1,19 @@
+{
+  "variable_mapping_id" : "DPM_NAC",
+  "maintenance_agency_id" : "ECB",
+  "code" : "DPM_NAC",
+  "name" : "Mapping of NACE code counterparty",
+  "variable_mapping_item" : [ {
+    "variable_mapping_id" : "DPM_NAC",
+    "variable_id" : "EBA_NAC",
+    "is_source" : "true",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  }, {
+    "variable_mapping_id" : "DPM_NAC",
+    "variable_id" : "ECNMC_ACTVTY",
+    "is_source" : "false",
+    "valid_from" : "1999-01-01",
+    "valid_to" : "9999-12-31"
+  } ]
+}
